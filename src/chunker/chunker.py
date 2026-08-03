@@ -40,16 +40,18 @@ def _prefix_for(article_num: int, articles_meta: dict[int, str],
 def build_chunks(blocks: list[dict]) -> list[dict]:
     """パーサ出力(Block.to_dict のリスト)からチャンクのリストを作る。"""
     articles_meta = {b["article_num"]: b["article_heading"]
-                     for b in blocks if b["kind"] == "条文本体"}
+                     for b in blocks
+                     if b["kind"] == "条文本体" and not b["is_supplementary"]}
 
-    # 条文本体を条ごとに集約(項の出現順を保持)
-    by_article: dict[int, list[dict]] = {}
+    # 条文本体を条ごとに集約(項の出現順を保持)。附則は別名前空間のためキーを分ける
+    by_article: dict[tuple[bool, int], list[dict]] = {}
     others: list[dict] = []
     for b in blocks:
         if b["kind"] == "条文本体":
-            by_article.setdefault(b["article_num"], []).append(b)
+            by_article.setdefault((b["is_supplementary"], b["article_num"]), []).append(b)
         else:
             others.append(b)
+    main_articles = {n for (supp, n) in by_article if not supp}
 
     chunks: list[dict] = []
 
@@ -67,26 +69,35 @@ def build_chunks(blocks: list[dict]) -> list[dict]:
             "text": (prefix + "\n" + text) if prefix else text,
             "has_prev_ref": b["has_prev_ref"],
             "has_beppyo_ref": b["has_beppyo_ref"],
+            "is_supplementary": b.get("is_supplementary", False),
+            "kind_detail": b.get("kind_detail"),
             "is_example_only": is_example_only,
             "example_count": example_count,
             "example_index": example_index,
         })
 
-    for num in sorted(by_article):
-        items = by_article[num]
+    for supp, num in sorted(by_article):
+        items = by_article[(supp, num)]
+        stem = f"supp{num:03d}" if supp else f"art{num:03d}"
+        if supp:
+            # 附則であることが条見出しから分かるようにする(形式: 「附則 施行期日」)。
+            # 入力ブロックを破壊しないようコピーする
+            items = [{**b, "article_heading": f"附則 {b['article_heading']}".strip()}
+                     for b in items]
         full_text = "\n".join(b["text"] for b in items)
         if len(full_text) <= SPLIT_THRESHOLD or len(items) == 1:
-            prefix = _prefix_for(num, articles_meta, full_text, None, split=False)
+            prefix = "" if supp else _prefix_for(num, articles_meta, full_text,
+                                                 None, split=False)
             merged = dict(items[0])
             # フラグは第1項だけでなく条全体のテキストから判定し直す
             merged["has_prev_ref"] = REF_RE.search(full_text) is not None
             merged["has_beppyo_ref"] = "別表" in full_text
-            add(f"art{num:03d}", merged, full_text, None, prefix)
+            add(stem, merged, full_text, None, prefix)
         else:
             for b in items:
-                prefix = _prefix_for(num, articles_meta, b["text"],
-                                     b["item_num"], split=True)
-                add(f"art{num:03d}_p{b['item_num']}", b, b["text"],
+                prefix = "" if supp else _prefix_for(num, articles_meta, b["text"],
+                                                     b["item_num"], split=True)
+                add(f"{stem}_p{b['item_num']}", b, b["text"],
                     b["item_num"], prefix)
 
     # 記入例: 条ごとに例の総数と順序を確定してからチャンク化する
@@ -108,7 +119,7 @@ def build_chunks(blocks: list[dict]) -> list[dict]:
             header = (f"第{b['article_num']}条（{b['article_heading']}）"
                       f"［例{idx}（全{count}例中）］")
             add(f"{key}{seq}", b, b["text"], None, header,
-                is_example_only=b["article_num"] not in by_article,
+                is_example_only=b["article_num"] not in main_articles,
                 example_count=count, example_index=idx)
         else:
             add(f"{key}{seq}", b, b["text"], None, "")
@@ -122,6 +133,7 @@ def example_only_articles(blocks: list[dict]) -> list[int]:
     判定ロジック: kind=記入例 のブロックが持つ条番号の集合から、
     kind=条文本体 のブロックが持つ条番号の集合を引いた差分(0=条番号不明は除外)。
     """
-    canonical = {b["article_num"] for b in blocks if b["kind"] == "条文本体"}
+    canonical = {b["article_num"] for b in blocks
+                 if b["kind"] == "条文本体" and not b["is_supplementary"]}
     in_examples = {b["article_num"] for b in blocks if b["kind"] == "記入例"}
     return sorted(n for n in in_examples - canonical if n > 0)
