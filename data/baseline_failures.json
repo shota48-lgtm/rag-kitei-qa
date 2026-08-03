@@ -1,0 +1,92 @@
+[
+ {
+  "id": "q023",
+  "question": "急にお金が必要になったとき給料を前払いしてもらえますか",
+  "expected": [
+   "art048"
+  ],
+  "rank": 8,
+  "top5": [
+   {
+    "chunk_id": "art048_comm1",
+    "article": 48,
+    "heading": "賃金の非常時払い",
+    "kind": "解説",
+    "score": 0.8461
+   },
+   {
+    "chunk_id": "art042_p7",
+    "article": 42,
+    "heading": "代替休暇",
+    "kind": "条文本体",
+    "score": 0.8281
+   },
+   {
+    "chunk_id": "art042_p8",
+    "article": 42,
+    "heading": "代替休暇",
+    "kind": "条文本体",
+    "score": 0.8216
+   },
+   {
+    "chunk_id": "art046_comm1",
+    "article": 46,
+    "heading": "賃金の計算期間及び支払日",
+    "kind": "解説",
+    "score": 0.8212
+   },
+   {
+    "chunk_id": "art042_p2",
+    "article": 42,
+    "heading": "代替休暇",
+    "kind": "条文本体",
+    "score": 0.8195
+   }
+  ]
+ },
+ {
+  "id": "q036",
+  "question": "休みの日に仕事を頼まれたら断れませんか",
+  "expected": [
+   "art021"
+  ],
+  "rank": null,
+  "top5": [
+   {
+    "chunk_id": "art042_p3",
+    "article": 42,
+    "heading": "代替休暇",
+    "kind": "条文本体",
+    "score": 0.8016
+   },
+   {
+    "chunk_id": "art020_comm1",
+    "article": 20,
+    "heading": "休日",
+    "kind": "解説",
+    "score": 0.7969
+   },
+   {
+    "chunk_id": "art020",
+    "article": 20,
+    "heading": "休日",
+    "kind": "条文本体",
+    "score": 0.7963
+   },
+   {
+    "chunk_id": "art020_ex1",
+    "article": 20,
+    "heading": "休日",
+    "kind": "記入例",
+    "score": 0.7962
+   },
+   {
+    "chunk_id": "art018",
+    "article": 18,
+    "heading": "遅刻、早退、欠勤等",
+    "kind": "条文本体",
+    "score": 0.7928
+   }
+  ]
+ }
+]
