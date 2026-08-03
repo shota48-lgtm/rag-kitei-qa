@@ -57,16 +57,8 @@ def load_corpus(stage: str) -> list[dict]:
     return chunks  # 1a
 
 
-def tokenize_ja(text: str) -> list[str]:
-    """BM25用の日本語トークナイザ(Janome。STAGE 3 でPO承認後に使用)。"""
-    global _janome
-    try:
-        _janome
-    except NameError:
-        from janome.tokenizer import Tokenizer
-        _janome = Tokenizer(wakati=True)
-    # 記号と空白を除いた表層形
-    return [t for t in _janome.tokenize(text) if re.search(r"[一-龥ぁ-んァ-ヶa-zA-Z0-9０-９]", t)]
+sys.path.insert(0, str(ROOT))
+from src.index import tokenize_ja  # noqa: E402 (Janome。PO承認 2026-08-04)
 
 
 class BM25:
@@ -121,7 +113,7 @@ def main():
     print(f"stage={stage} コーパス{len(corpus)}チャンク / 通常質問{len(qs)}問")
 
     need_vec = stage != "3b"
-    need_bm25 = stage in ("3b", "3c", "4b")
+    need_bm25 = stage in ("3b", "3c")
 
     vec_ranks = {}
     if need_vec:
@@ -138,12 +130,23 @@ def main():
             vec_ranks[qi] = list(np.argsort(-sims[qi]))
 
     bm25_ranks = {}
+    bm25_build_sec = bm25_query_secs = None
     if need_bm25:
+        rss_before = psutil.Process().memory_info().rss / 1024 / 1024
+        t0 = time.perf_counter()
         docs_tokens = [tokenize_ja(c["text"]) for c in corpus]
         bm25 = BM25(docs_tokens)
+        bm25_build_sec = time.perf_counter() - t0
+        rss_after = psutil.Process().memory_info().rss / 1024 / 1024
+        bm25_query_secs = []
         for qi, q in enumerate(qs):
+            t0 = time.perf_counter()
             s = bm25.scores(tokenize_ja(q["question"]))
+            bm25_query_secs.append(time.perf_counter() - t0)
             bm25_ranks[qi] = list(np.argsort(-s))
+        print(f"BM25構築(トークン化含む): {bm25_build_sec:.2f}秒 / "
+              f"クエリ1件(トークン化+検索): 平均{sum(bm25_query_secs) / len(bm25_query_secs) * 1000:.1f}ms / "
+              f"Janome+インデックスのRSS増分: {rss_after - rss_before:+.1f}MB")
 
     reranker = None
     rerank_times = []
@@ -156,9 +159,10 @@ def main():
     for qi, q in enumerate(qs):
         if stage == "3b":
             ranked_idx = bm25_ranks[qi]
-        elif stage in ("3c", "4b"):
+        elif stage == "3c":
             ranked_idx = rrf_fuse([vec_ranks[qi], bm25_ranks[qi]], len(corpus))
         else:
+            # 4b は STAGE 3 の最良構成 = ベクトル単独(3aがR@1/MRRとも3b/3cを上回った)
             ranked_idx = vec_ranks[qi]
         if stage == "4b":
             import torch
@@ -196,6 +200,10 @@ def main():
         d: f"{h}/{t}" for d, (h, t) in by_diff.items()}
     if rerank_times:
         metrics["rerank_sec_per_q"] = round(sum(rerank_times) / len(rerank_times), 2)
+    if bm25_build_sec is not None:
+        metrics["bm25_build_sec"] = round(bm25_build_sec, 2)
+        metrics["bm25_query_ms_avg"] = round(
+            sum(bm25_query_secs) / len(bm25_query_secs) * 1000, 1)
     metrics["peak_rss_mb"] = round(psutil.Process().memory_info().peak_wset / 1024 / 1024, 1)
 
     print(json.dumps(metrics, ensure_ascii=False, indent=1))
