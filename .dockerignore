@@ -1,0 +1,22 @@
+# ビルドコンテキストから除外するもの
+.venv/
+__pycache__/
+**/__pycache__/
+*.pyc
+.git/
+.pytest_cache/
+.env
+.env.example
+.streamlit/
+data/*.pdf
+data/stage_results/
+docs/
+prompts/
+scripts/
+tests/
+app.py
+*.md
+LICENSE
+.gitignore
+Dockerfile
+docker-compose.yml

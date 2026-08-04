@@ -176,6 +176,19 @@ copy .env.example .env
 .venv\Scripts\python scripts\build_index.py   :: 埋め込み+FAISS(2回実行でバイト同一を確認済み)
 ```
 
+### Docker での実行(API)
+
+FastAPI 版(api.py)は Docker でも実行できる。埋め込みモデルはイメージに同梱済みのため、起動時のダウンロードは発生しない。
+
+```
+docker build -t rag-kitei-qa:latest .
+docker run -d -p 8000:8000 --env-file .env rag-kitei-qa:latest
+:: または
+docker compose up -d
+```
+
+なお、公開デモのデプロイに Docker は使っていない。デプロイ先の Streamlit Community Cloud が Docker 非対応であり、無料で Docker コンテナをホストできる選択肢がなかったためである(コンテナ化は実行環境の再現性担保と MCP サーバの実行環境として残している)。
+
 ## リポジトリ構成
 
 - `app.py` — Streamlit アプリ本体
