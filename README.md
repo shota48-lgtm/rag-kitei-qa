@@ -66,6 +66,14 @@ copy .env.example .env                        # GEMINI_API_KEY を設定
 
 (Phase 6 以降で追記予定。各Phaseの詳細は docs/PHASE*_RESULT.md を参照)
 
-## 出典
+## 出典と免責
 
-- 厚生労働省 モデル就業規則: https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/zigyonushi/model/index.html
+- 対象文書は厚生労働省が公開する「モデル就業規則」です。
+  **本リポジトリには当該PDFを含みません**(scripts/fetch_pdf.py で再取得します)
+  https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/zigyonushi/model/index.html
+- 本システムの回答は**一次回答であり、法的助言ではありません**
+- 実際の規程内容は**各企業の就業規則**を確認する必要があります
+
+## ライセンス
+
+MIT License(LICENSE ファイルを参照)。Copyright (c) 2026 Shota Kikuchi
