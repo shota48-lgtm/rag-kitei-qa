@@ -52,11 +52,40 @@ def test_example_only_detection(blocks):
 def test_article_headings(blocks):
     """2. 条番号と見出しの対応(第1・23・52・70条、Phase 0bで実測済みの見出し)"""
     headings = {b["article_num"]: b["article_heading"]
-                for b in blocks if b["kind"] == "条文本体"}
+                for b in blocks
+                if b["kind"] == "条文本体" and not b["is_supplementary"]}
     assert headings[1] == "目的"
     assert headings[23] == "年次有給休暇"
     assert headings[52] == "退職"
     assert headings[70] == "副業・兼業"
+
+
+def test_supplementary_namespace(chunks):
+    """附則が本則と別名前空間で保持されているか(第1条同士が別チャンク)"""
+    main1 = [c for c in chunks if c["article_num"] == 1
+             and c["kind"] == "条文本体" and not c["is_supplementary"]]
+    supp1 = [c for c in chunks if c["article_num"] == 1
+             and c["kind"] == "条文本体" and c["is_supplementary"]]
+    assert len(main1) == 1 and main1[0]["chunk_id"] == "art001"
+    assert len(supp1) == 1 and supp1[0]["chunk_id"] == "supp001"
+    assert supp1[0]["article_heading"] == "附則 施行期日"
+
+
+def test_commentary_attribution(chunks):
+    """解説チャンクの帰属条番号が本文中の【第N条】と一致するか(修正3の機械検証)"""
+    z2h = str.maketrans("０１２３４５６７８９", "0123456789")
+    for c in chunks:
+        if c["kind"] == "解説":
+            m = re.search(r"【第\s*([0-9０-９]+)\s*条", c["text"])
+            if m:
+                assert int(m.group(1).translate(z2h)) == c["article_num"], c["chunk_id"]
+            else:
+                assert c["kind_detail"] == "参考", c["chunk_id"]
+
+
+def test_no_article_zero(chunks):
+    """article_num が 0 のチャンクが存在しないこと(修正1の検証)"""
+    assert [c["chunk_id"] for c in chunks if not c["article_num"]] == []
 
 
 def test_no_page_numbers_remain(chunks):
