@@ -26,6 +26,7 @@ RAG(検索拡張生成: 検索した文書を根拠にLLMが回答を作る方�
 - [技術構成](#技術構成)
 - [評価](#評価)
 - [判断の記録(不採用にしたもの)](#判断の記録不採用にしたもの)
+- [MCP サーバ](#mcp-サーバ)
 - [開発上の発見](#開発上の発見)
 - [ローカルでの実行方法](#ローカルでの実行方法)
 - [リポジトリ構成](#リポジトリ構成)
@@ -54,6 +55,7 @@ RAG(検索拡張生成: 検索した文書を根拠にLLMが回答を作る方�
 | 生成 | gemini-3.5-flash-lite(temperature=0) | 無料枠のRPD 500/RPM 15が候補中唯一実用水準で、応答約1秒・条文グラウンディング良好を実測(docs/API_CONSTRAINTS.md) |
 | UI | Streamlit(1問1答) | @st.cache_resource でモデルを常駐でき、無料デプロイ先と一体で運用できるため |
 | デプロイ | Streamlit Community Cloud | クレジットカード登録が構造的に不要な無料ホスティングを9サービス調査した結果の現実解(DEPLOY_OPTIONS.md) |
+| MCPサーバ | mcp==2.0.0(公式SDK)+ stdio | Claude Code から条文検索を直接呼び出せる。検索はGemini API非消費(docs/PHASE7C_RESULT.md) |
 
 検索インデックスは事前構築して同梱(313KB)。デプロイ先での埋め込み計算を
 回避し、起動時のモデル準備を71秒→約14秒に短縮した(docs/PHASE5A_RESULT.md)。
@@ -138,6 +140,14 @@ Glitch は2025年7月にホスティング自体を終了、Render は512MBで�
 v1を採用した。v2は src/generator/prompts/answer_v2_rejected.txt として
 保存している(docs/PHASE4_RESULT.md)。
 
+### MCP Resources — 不採用
+
+MCPサーバには Tools のほかに Resources(静的データの公開)を実装できるが、見送った。条文取得は search_kitei で完結して提供情報が増えないこと、条文全文(261KB)の公開はクライアントのコンテキストを不必要に圧迫すること、リポジトリ内では Claude Code がファイルを直接読めることから、複雑化のコストが学習効果を上回ると判断した(docs/PHASE7C_RESULT.md)。
+
+### requirements への mcp 追加 — 分離を選択
+
+mcp==2.0.0 を requirements.txt に足すと、デプロイ先(Streamlit Community Cloud)が自動インストールする依存にデプロイ不要な12パッケージが増えるため、`requirements-mcp.txt` として分離した。MCPサーバ利用者のみ追加インストールする(docs/PHASE7C_RESULT.md)。
+
 ## 開発上の発見
 
 - **temperature=0 でも文言は非決定的**。同一入力の3回実行で citations と
@@ -189,14 +199,14 @@ docker compose up -d
 
 なお、公開デモのデプロイに Docker は使っていない。デプロイ先の Streamlit Community Cloud が Docker 非対応であり、無料で Docker コンテナをホストできる選択肢がなかったためである(コンテナ化は実行環境の再現性担保と MCP サーバの実行環境として残している)。
 
-### MCP サーバとしての利用(Claude Code から検索を呼ぶ)
+## MCP サーバ
 
-本プロジェクトの条文検索は MCP(Model Context Protocol)サーバとしても公開している(`mcp_server.py`、stdio トランスポート、SDK: mcp==2.0.0)。
+本プロジェクトの条文検索は MCP(Model Context Protocol)サーバとしても公開している(`mcp_server.py`、stdio トランスポート、SDK: mcp==2.0.0)。Claude Code をはじめとする MCP クライアントから、このリポジトリの検索器を直接ツールとして呼び出せる。
 
-- `search_kitei` — 条文の意味検索。**Gemini API を消費しない。** 条文さえ取得できれば回答は呼び出し側の LLM(Claude)自身が組み立てられるため、生成APIを経由しない設計を基本としている
-- `answer_kitei` — 検索+Gemini による回答生成(API消費あり。通常は不要)
+- `search_kitei` — 条文の意味検索。**Gemini API を消費しない。** 条文さえ取得できれば回答は呼び出し側の LLM(Claude)自身が組み立てられるため、生成APIを経由する必然性がない。検索は完全にローカルで完結する
+- `answer_kitei` — 検索+Gemini による回答生成(API消費あり)。docstring で「search_kitei で足りる場合は使わない」ことを明示し、既定では使わない想定
 
-接続方法(リポジトリ直下に `.mcp.json` を同梱済み):
+### 接続方法(リポジトリ直下に `.mcp.json` を同梱済み)
 
 ```
 pip install -r requirements-mcp.txt
@@ -205,6 +215,18 @@ claude mcp list   :: kitei-qa - ✔ Connected と表示されれば成功
 ```
 
 `.mcp.json` の Python パスは Windows 形式(`.venv/Scripts/python.exe`)のため、macOS/Linux では `.venv/bin/python` に読み替えること。
+
+### Claude Code からの実行結果(実例)
+
+Claude Code(ヘッドレス実行)から search_kitei を「有給休暇はいつから使えますか」で呼んだ実際の出力:
+
+> | # | chunk_id | article_num | article_heading | score |
+> |---|----------|-------------|-----------------|-------|
+> | 1 | art023_p7 | 23 | 年次有給休暇 | 0.876 |
+> | 2 | art023_p1 | 23 | 年次有給休暇 | 0.850 |
+> | 3 | art023_p3 | 23 | 年次有給休暇 | 0.849 |
+
+ローカルAPI(Phase 7a)・Dockerコンテナ(Phase 7b)と同一の上位・スコアであり、同じ検索器が3つの経路(Streamlit / FastAPI+Docker / MCP)から一貫して動くことを確認している(docs/PHASE7C_RESULT.md)。
 
 ## リポジトリ構成
 
