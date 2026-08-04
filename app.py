@@ -75,7 +75,10 @@ if question:
             gen = Generator(api_key=api_key)
             result = gen.answer_4a(question, top)
     except requests.HTTPError as e:
-        if e.response is not None and e.response.status_code == 429:
+        # 429(レート制限)と5xx(APIサーバ側の一時障害。503需要スパイクを実測)は
+        # いずれも「時間をおけば復旧する」状況のため同じ案内にする(Phase 5d-3)
+        status = e.response.status_code if e.response is not None else None
+        if status == 429 or (status is not None and 500 <= status <= 504):
             st.warning("一時的に混雑しています。しばらく待ってから再度お試しください。")
         else:
             st.error("回答の作成に失敗しました。時間をおいて再度お試しください。")

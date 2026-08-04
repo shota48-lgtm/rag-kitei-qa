@@ -22,7 +22,9 @@ MIN_INTERVAL_SEC = 5.0
 
 
 def _load_prompt(name: str) -> str:
-    lines = (PROMPT_DIR / name).read_text(encoding="utf-8").splitlines()
+    # utf-8-sig でBOMを除去して読む。BOM付きファイルでは先頭行が「﻿#」に
+    # なりコメント除去が効かず、ヘッダがプロンプトに混入するため(Phase 5dで実測)
+    lines = (PROMPT_DIR / name).read_text(encoding="utf-8-sig").splitlines()
     return "\n".join(ln for ln in lines if not ln.startswith("#")).strip()
 
 
