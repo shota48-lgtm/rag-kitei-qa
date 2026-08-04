@@ -1,0 +1,1368 @@
+{
+ "summary": {
+  "rejection_recall": "10/10",
+  "rejected_ok_ids": [
+   "q041",
+   "q042",
+   "q043",
+   "q044",
+   "q045",
+   "q046",
+   "q047",
+   "q048",
+   "q049",
+   "q050"
+  ],
+  "false_rejections": "11/40",
+  "false_rejection_ids": [
+   "q001",
+   "q003",
+   "q006",
+   "q007",
+   "q008",
+   "q009",
+   "q016",
+   "q023",
+   "q032",
+   "q036",
+   "q037"
+  ],
+  "citation_overlap": "29/40",
+  "citation_exact": "27/40",
+  "generation_side_errors": [],
+  "mode": "4b",
+  "total_requests": 80,
+  "requests_per_q": 1.6
+ },
+ "results": [
+  {
+   "id": "q001",
+   "question": "試用期間はどれくらいですか",
+   "difficulty": "easy",
+   "expected_answer": "採用日から○か月間（短縮・省略の場合あり）",
+   "expected_articles": [
+    6
+   ],
+   "expected_chunks": [
+    "art006"
+   ],
+   "retrieved_chunks": [
+    "art006",
+    "art042_p3",
+    "art023_p2"
+   ],
+   "retrieved_articles": [
+    6,
+    42,
+    23
+   ],
+   "answer": "規程に記載がありません。",
+   "citations": [],
+   "is_rejected": true,
+   "rejection_reason": "試用期間の具体的な月数が条文中の空欄となっており、決定された期間が記載されていないため。"
+  },
+  {
+   "id": "q002",
+   "question": "慶弔休暇はどんなときにもらえますか",
+   "difficulty": "easy",
+   "expected_answer": "本人の結婚、妻の出産、親族の死亡のとき",
+   "expected_articles": [
+    30
+   ],
+   "expected_chunks": [
+    "art030"
+   ],
+   "retrieved_chunks": [
+    "art030",
+    "art042_p3",
+    "art042_p2"
+   ],
+   "retrieved_articles": [
+    30,
+    42,
+    42
+   ],
+   "answer": "労働者が申請した場合に慶弔休暇が与えられるのは、本人が結婚したとき、妻が出産したとき、配偶者、子又は父母が死亡したとき、兄弟姉妹、祖父母、配偶者の父母又は兄弟姉妹が死亡したときです。",
+   "citations": [
+    30
+   ],
+   "is_rejected": false,
+   "rejection_reason": ""
+  },
+  {
+   "id": "q003",
+   "question": "退職金はいつ支払われますか",
+   "difficulty": "easy",
+   "expected_answer": "支給事由発生日から○か月以内",
+   "expected_articles": [
+    56
+   ],
+   "expected_chunks": [
+    "art056"
+   ],
+   "retrieved_chunks": [
+    "art056",
+    "art055",
+    "art054"
+   ],
+   "retrieved_articles": [
+    56,
+    55,
+    54
+   ],
+   "answer": "規程に記載がありません。",
+   "citations": [],
+   "is_rejected": true,
+   "rejection_reason": "第56条に支払時期の月数が記載されていないため推測が必要です。"
+  },
+  {
+   "id": "q004",
+   "question": "健康診断は年に何回ありますか",
+   "difficulty": "easy",
+   "expected_answer": "年1回（深夜労働従事者は6か月ごとに1回）",
+   "expected_articles": [
+    59
+   ],
+   "expected_chunks": [
+    "art059"
+   ],
+   "retrieved_chunks": [
+    "art059",
+    "art061",
+    "art060"
+   ],
+   "retrieved_articles": [
+    59,
+    61,
+    60
+   ],
+   "answer": "採用の際及び毎年1回、深夜労働に従事する者は6か月ごとに1回行われます。",
+   "citations": [
+    59
+   ],
+   "is_rejected": false,
+   "rejection_reason": ""
+  },
+  {
+   "id": "q005",
+   "question": "副業はできますか",
+   "difficulty": "easy",
+   "expected_answer": "はい。勤務時間外は可（届出制、制限あり）",
+   "expected_articles": [
+    70
+   ],
+   "expected_chunks": [
+    "art070"
+   ],
+   "retrieved_chunks": [
+    "art038_ex1",
+    "art070",
+    "art042_p3"
+   ],
+   "retrieved_articles": [
+    38,
+    70,
+    42
+   ],
+   "answer": "労働者は、勤務時間外において、他の会社等の業務に従事することができます。なお、規程では複数の選択肢が示されており、実際の適用内容は会社への確認が必要です。",
+   "citations": [
+    38,
+    70
+   ],
+   "is_rejected": false,
+   "rejection_reason": ""
+  },
+  {
+   "id": "q006",
+   "question": "年次有給休暇は何日もらえますか",
+   "difficulty": "easy",
+   "expected_answer": "入社6か月後に10日（勤続に応じ最大20日）",
+   "expected_articles": [
+    23
+   ],
+   "expected_chunks": [
+    "art023_p1"
+   ],
+   "retrieved_chunks": [
+    "art023_p1",
+    "art023_p2",
+    "art023_p7"
+   ],
+   "retrieved_articles": [
+    23,
+    23,
+    23
+   ],
+   "answer": "規程に記載がありません。",
+   "citations": [],
+   "is_rejected": true,
+   "rejection_reason": "個人の勤続期間や労働条件が指定されていないため、具体的な付与日数を特定できません。"
+  },
+  {
+   "id": "q007",
+   "question": "給料はいつ支払われますか",
+   "difficulty": "easy",
+   "expected_answer": "毎月○日締め、翌月○日払い",
+   "expected_articles": [
+    46
+   ],
+   "expected_chunks": [
+    "art046"
+   ],
+   "retrieved_chunks": [
+    "art046",
+    "art043",
+    "art023_p9"
+   ],
+   "retrieved_articles": [
+    46,
+    43,
+    23
+   ],
+   "answer": "規程に記載がありません。",
+   "citations": [],
+   "is_rejected": true,
+   "rejection_reason": "条文に具体的な支払日が空欄となっており確定できないため"
+  },
+  {
+   "id": "q008",
+   "question": "昇給はいつありますか",
+   "difficulty": "easy",
+   "expected_answer": "毎年○月○日（勤務成績良好者が対象）",
+   "expected_articles": [
+    49
+   ],
+   "expected_chunks": [
+    "art049"
+   ],
+   "retrieved_chunks": [
+    "art049",
+    "art046",
+    "art037"
+   ],
+   "retrieved_articles": [
+    49,
+    46,
+    37
+   ],
+   "answer": "規程に記載がありません。",
+   "citations": [],
+   "is_rejected": true,
+   "rejection_reason": "第49条に昇給を行う月日が空欄となっており、具体的な時期が特定できないため。"
+  },
+  {
+   "id": "q009",
+   "question": "賞与はもらえますか",
+   "difficulty": "easy",
+   "expected_answer": "はい。算定対象期間の在籍者に支給（例外あり）",
+   "expected_articles": [
+    50
+   ],
+   "expected_chunks": [
+    "art050"
+   ],
+   "retrieved_chunks": [
+    "art050",
+    "art055",
+    "art066"
+   ],
+   "retrieved_articles": [
+    50,
+    55,
+    66
+   ],
+   "answer": "規程に記載がありません。",
+   "citations": [],
+   "is_rejected": true,
+   "rejection_reason": "条文には賞与の支給条件や原則が記載されていますが、個人の状況において実際に賞与をもらえるかどうかまでは判断できないため。"
+  },
+  {
+   "id": "q010",
+   "question": "休職になるのはどんなときですか",
+   "difficulty": "easy",
+   "expected_answer": "業務外傷病の欠勤が○か月超のときなど",
+   "expected_articles": [
+    9
+   ],
+   "expected_chunks": [
+    "art009"
+   ],
+   "retrieved_chunks": [
+    "art009",
+    "art042_p3",
+    "art043"
+   ],
+   "retrieved_articles": [
+    9,
+    42,
+    43
+   ],
+   "answer": "労働者が業務外の傷病による欠勤が一定の期間を超えなお療養を継続する必要があるため勤務できないとき、または特別な事情があり休職させることが適当と認められるときに休職となります。",
+   "citations": [
+    9
+   ],
+   "is_rejected": false,
+   "rejection_reason": ""
+  },
+  {
+   "id": "q011",
+   "question": "表彰されるのはどんなときですか",
+   "difficulty": "easy",
+   "expected_answer": "有益な発明・永年勤続・社会的功績など",
+   "expected_articles": [
+    66
+   ],
+   "expected_chunks": [
+    "art066"
+   ],
+   "retrieved_chunks": [
+    "art066",
+    "art049",
+    "art050"
+   ],
+   "retrieved_articles": [
+    66,
+    49,
+    50
+   ],
+   "answer": "会社は、業務上有益な発明や考案を行い会社の業績に貢献したとき、永年にわたって誠実に勤務し成績が優秀で他の模範となるとき、永年にわたり無事故で継続勤務したとき、社会的功績があり会社及び労働者の名誉となったとき、またはこれらに準ずる善行や功労のあったときに表彰することがあります。",
+   "citations": [
+    66
+   ],
+   "is_rejected": false,
+   "rejection_reason": ""
+  },
+  {
+   "id": "q012",
+   "question": "懲戒にはどんな種類がありますか",
+   "difficulty": "easy",
+   "expected_answer": "けん責・減給・出勤停止・懲戒解雇の4種類",
+   "expected_articles": [
+    67
+   ],
+   "expected_chunks": [
+    "art067"
+   ],
+   "retrieved_chunks": [
+    "art067",
+    "art068",
+    "art032"
+   ],
+   "retrieved_articles": [
+    67,
+    68,
+    32
+   ],
+   "answer": "懲戒の種類として、けん責、減給、出勤停止、懲戒解雇があります。",
+   "citations": [
+    67
+   ],
+   "is_rejected": false,
+   "rejection_reason": ""
+  },
+  {
+   "id": "q013",
+   "question": "育児時間はもらえますか",
+   "difficulty": "easy",
+   "expected_answer": "はい。1歳未満の子を持つ女性は1日2回各30分",
+   "expected_articles": [
+    27
+   ],
+   "expected_chunks": [
+    "art027"
+   ],
+   "retrieved_chunks": [
+    "art027",
+    "art042_p3",
+    "art026"
+   ],
+   "retrieved_articles": [
+    27,
+    42,
+    26
+   ],
+   "answer": "1歳に満たない子を養育する女性労働者から請求があったときは、休憩時間のほか1日について2回、1回について30分の育児時間を与えます。",
+   "citations": [
+    27
+   ],
+   "is_rejected": false,
+   "rejection_reason": ""
+  },
+  {
+   "id": "q014",
+   "question": "家族手当は誰が対象ですか",
+   "difficulty": "easy",
+   "expected_answer": "18歳未満の子・65歳以上の父母の扶養者",
+   "expected_articles": [
+    35
+   ],
+   "expected_chunks": [
+    "art035"
+   ],
+   "retrieved_chunks": [
+    "art035",
+    "art027",
+    "art030"
+   ],
+   "retrieved_articles": [
+    35,
+    27,
+    30
+   ],
+   "answer": "家族手当は、家族を扶養している労働者に対し支給します。なお、規程では複数の選択肢が示されており、実際の適用内容は会社への確認が必要です。",
+   "citations": [
+    35
+   ],
+   "is_rejected": false,
+   "rejection_reason": ""
+  },
+  {
+   "id": "q015",
+   "question": "裁判員に選ばれたら休暇は取れますか",
+   "difficulty": "easy",
+   "expected_answer": "はい。必要な日数の休暇が与えられる",
+   "expected_articles": [
+    32
+   ],
+   "expected_chunks": [
+    "art032"
+   ],
+   "retrieved_chunks": [
+    "art032",
+    "art042_p3",
+    "art042_p2"
+   ],
+   "retrieved_articles": [
+    32,
+    42,
+    42
+   ],
+   "answer": "労働者が裁判員若しくは補充裁判員となった場合又は裁判員候補者となった場合には休暇が与えられます。裁判員又は補充裁判員となった場合は必要な日数、裁判員候補者となった場合は必要な時間の休暇となります。",
+   "citations": [
+    32
+   ],
+   "is_rejected": false,
+   "rejection_reason": ""
+  },
+  {
+   "id": "q016",
+   "question": "入社してすぐ有給は使えますか",
+   "difficulty": "medium",
+   "expected_answer": "いいえ。6か月継続勤務と8割出勤が必要",
+   "expected_articles": [
+    23
+   ],
+   "expected_chunks": [
+    "art023_p1"
+   ],
+   "retrieved_chunks": [
+    "art023_p1",
+    "art023_p7",
+    "art043"
+   ],
+   "retrieved_articles": [
+    23,
+    23,
+    43
+   ],
+   "answer": "規程に記載がありません。",
+   "citations": [],
+   "is_rejected": true,
+   "rejection_reason": "条文には採用日から6か月間継続勤務した労働者に対して有給休暇を与えると定められており、入社してすぐ使えるかについては書かれていないため。"
+  },
+  {
+   "id": "q017",
+   "question": "有給を使い切れなかったら翌年に持ち越せますか",
+   "difficulty": "medium",
+   "expected_answer": "はい。付与日から2年以内なら繰越可",
+   "expected_articles": [
+    23
+   ],
+   "expected_chunks": [
+    "art023_p7"
+   ],
+   "retrieved_chunks": [
+    "art023_p7",
+    "art023_p8",
+    "art042_p8"
+   ],
+   "retrieved_articles": [
+    23,
+    23,
+    42
+   ],
+   "answer": "付与日から1年以内に取得しなかった年次有給休暇は、付与日から2年以内に限り繰り越して取得することができます。",
+   "citations": [
+    23
+   ],
+   "is_rejected": false,
+   "rejection_reason": ""
+  },
+  {
+   "id": "q018",
+   "question": "有給って1時間単位でも取れるの",
+   "difficulty": "medium",
+   "expected_answer": "はい。労使協定により年5日の範囲で取得可",
+   "expected_articles": [
+    24
+   ],
+   "expected_chunks": [
+    "art024"
+   ],
+   "retrieved_chunks": [
+    "art024",
+    "art009_ex1",
+    "art042_p5"
+   ],
+   "retrieved_articles": [
+    24,
+    9,
+    42
+   ],
+   "answer": "労働者代表との書面による協定に基づき、年次有給休暇の日数のうち1年について5日の範囲で1時間単位で付与します。",
+   "citations": [
+    24
+   ],
+   "is_rejected": false,
+   "rejection_reason": ""
+  },
+  {
+   "id": "q019",
+   "question": "会社を辞めたいときはどうすればいいですか",
+   "difficulty": "medium",
+   "expected_answer": "退職願を提出（承認または○日経過で退職）",
+   "expected_articles": [
+    52
+   ],
+   "expected_chunks": [
+    "art052"
+   ],
+   "retrieved_chunks": [
+    "art052",
+    "art018",
+    "art008"
+   ],
+   "retrieved_articles": [
+    52,
+    18,
+    8
+   ],
+   "answer": "労働者が退職するときは、退職を願い出て会社が承認したとき、又は退職願を提出して日が経過したときに退職となります。",
+   "citations": [
+    52
+   ],
+   "is_rejected": false,
+   "rejection_reason": ""
+  },
+  {
+   "id": "q020",
+   "question": "退職するとき在職証明のような書類はもらえますか",
+   "difficulty": "medium",
+   "expected_answer": "はい。請求すれば遅滞なく交付される",
+   "expected_articles": [
+    52
+   ],
+   "expected_chunks": [
+    "art052"
+   ],
+   "retrieved_chunks": [
+    "art052",
+    "art005",
+    "art056"
+   ],
+   "retrieved_articles": [
+    52,
+    5,
+    56
+   ],
+   "answer": "労働者が退職し、又は解雇された場合、その請求に基づき、使用期間、業務の種類、地位、賃金又は退職の事由を記載した証明書を遅滞なく交付します。",
+   "citations": [
+    52
+   ],
+   "is_rejected": false,
+   "rejection_reason": ""
+  },
+  {
+   "id": "q021",
+   "question": "給料は現金でもらえますか、それとも振込ですか",
+   "difficulty": "medium",
+   "expected_answer": "原則通貨で直接払い。同意すれば口座振込",
+   "expected_articles": [
+    47
+   ],
+   "expected_chunks": [
+    "art047"
+   ],
+   "retrieved_chunks": [
+    "art047",
+    "art046",
+    "art033"
+   ],
+   "retrieved_articles": [
+    47,
+    46,
+    33
+   ],
+   "answer": "賃金は、労働者に対し通貨で直接その全額を支払うこととされていますが、労働者が同意した場合は、労働者本人の指定する金融機関の預貯金口座又は証券総合口座へ振込により支払われます。",
+   "citations": [
+    47
+   ],
+   "is_rejected": false,
+   "rejection_reason": ""
+  },
+  {
+   "id": "q022",
+   "question": "給料から天引きされるものは何ですか",
+   "difficulty": "medium",
+   "expected_answer": "所得税・住民税・社会保険料・協定控除分",
+   "expected_articles": [
+    47
+   ],
+   "expected_chunks": [
+    "art047"
+   ],
+   "retrieved_chunks": [
+    "art047",
+    "art045",
+    "art046"
+   ],
+   "retrieved_articles": [
+    47,
+    45,
+    46
+   ],
+   "answer": "賃金から控除されるものは、源泉所得税、住民税、健康保険、厚生年金保険及び雇用保険の保険料の被保険者負担分、そして労働者代表との書面による協定により賃金から控除することとした社宅入居料、財形貯蓄の積立金及び組合費です。",
+   "citations": [
+    47
+   ],
+   "is_rejected": false,
+   "rejection_reason": ""
+  },
+  {
+   "id": "q023",
+   "question": "急にお金が必要になったとき給料を前払いしてもらえますか",
+   "difficulty": "medium",
+   "expected_answer": "はい。出産・疾病・災害等なら請求可能",
+   "expected_articles": [
+    48
+   ],
+   "expected_chunks": [
+    "art048"
+   ],
+   "retrieved_chunks": [
+    "art042_p7",
+    "art042_p8",
+    "art042_p2"
+   ],
+   "retrieved_articles": [
+    42,
+    42,
+    42
+   ],
+   "answer": "規程に記載がありません。",
+   "citations": [],
+   "is_rejected": true,
+   "rejection_reason": "条文には代替休暇制度における割増賃金の支払い方法や精算についてのみ規定されており、給与の一般的な前払いに関する規定は含まれていないため。"
+  },
+  {
+   "id": "q024",
+   "question": "残業代の割増率は何％ですか",
+   "difficulty": "medium",
+   "expected_answer": "25％（45時間超35％、60時間超50％）",
+   "expected_articles": [
+    40
+   ],
+   "expected_chunks": [
+    "art040_p1"
+   ],
+   "retrieved_chunks": [
+    "art040_p2",
+    "art040_p1",
+    "art042_p4"
+   ],
+   "retrieved_articles": [
+    40,
+    40,
+    42
+   ],
+   "answer": "時間外労働に対する割増賃金率は、時間外労働45時間以下は25パーセント、時間外労働45時間超から60時間以下は35パーセント、時間外労働60時間超は50パーセント、60時間を超える時間外労働のうち代替休暇を取得した時間は35パーセントです。また、1年間の時間外労働の時間数が360時間を超えた部分については40パーセントとなります。",
+   "citations": [
+    40
+   ],
+   "is_rejected": false,
+   "rejection_reason": ""
+  },
+  {
+   "id": "q025",
+   "question": "妊娠中に病院へ行く時間はもらえますか",
+   "difficulty": "medium",
+   "expected_answer": "はい。妊娠週数に応じた回数の通院を認める",
+   "expected_articles": [
+    26
+   ],
+   "expected_chunks": [
+    "art026"
+   ],
+   "retrieved_chunks": [
+    "art026",
+    "art009_ex1",
+    "art027"
+   ],
+   "retrieved_articles": [
+    26,
+    9,
+    27
+   ],
+   "answer": "妊娠中又は出産後１年を経過しない女性労働者から、所定労働時間内に、母子保健法に基づく保健指導又は健康診査を受けるために申出があったときは、産前の場合や医師等の指示に応じた範囲で時間内通院が認められます。",
+   "citations": [
+    26
+   ],
+   "is_rejected": false,
+   "rejection_reason": ""
+  },
+  {
+   "id": "q026",
+   "question": "健康診断の結果が悪いと仕事を制限されることはありますか",
+   "difficulty": "medium",
+   "expected_answer": "はい。就業禁止・時間短縮・配転等あり",
+   "expected_articles": [
+    59
+   ],
+   "expected_chunks": [
+    "art059"
+   ],
+   "retrieved_chunks": [
+    "art059",
+    "art060",
+    "art061"
+   ],
+   "retrieved_articles": [
+    59,
+    60,
+    61
+   ],
+   "answer": "健康診断の結果必要と認めるときは、一定期間の就業禁止、労働時間の短縮、配置転換その他健康保持上必要な措置を命ずることがあります。",
+   "citations": [
+    59
+   ],
+   "is_rejected": false,
+   "rejection_reason": ""
+  },
+  {
+   "id": "q027",
+   "question": "引っ越しなどで提出書類の内容が変わったら届出は必要ですか",
+   "difficulty": "medium",
+   "expected_answer": "はい。速やかに書面で届け出る",
+   "expected_articles": [
+    5
+   ],
+   "expected_chunks": [
+    "art005"
+   ],
+   "retrieved_chunks": [
+    "art005",
+    "art016",
+    "art008"
+   ],
+   "retrieved_articles": [
+    5,
+    16,
+    8
+   ],
+   "answer": "採用時の提出書類として提出した書類の記載事項に変更を生じたときは、速やかに書面で会社に変更事項を届け出なければなりません。",
+   "citations": [
+    5
+   ],
+   "is_rejected": false,
+   "rejection_reason": ""
+  },
+  {
+   "id": "q028",
+   "question": "出退勤の記録は自分でやらないといけませんか",
+   "difficulty": "medium",
+   "expected_answer": "はい。始業・終業時に自らタイムカードを打刻",
+   "expected_articles": [
+    17
+   ],
+   "expected_chunks": [
+    "art017"
+   ],
+   "retrieved_chunks": [
+    "art017",
+    "art045",
+    "art018"
+   ],
+   "retrieved_articles": [
+    17,
+    45,
+    18
+   ],
+   "answer": "労働者は始業及び終業時にタイムカードを自ら打刻し、始業及び終業の時刻を記録しなければなりません。",
+   "citations": [
+    17
+   ],
+   "is_rejected": false,
+   "rejection_reason": ""
+  },
+  {
+   "id": "q029",
+   "question": "契約社員ですが期限のない雇用に変わることはできますか",
+   "difficulty": "medium",
+   "expected_answer": "はい。通算契約期間5年超なら申込みで転換可",
+   "expected_articles": [
+    57
+   ],
+   "expected_chunks": [
+    "art057"
+   ],
+   "retrieved_chunks": [
+    "art057",
+    "art042_p3",
+    "art042_p2"
+   ],
+   "retrieved_articles": [
+    57,
+    42,
+    42
+   ],
+   "answer": "期間の定めのある労働契約で雇用する従業員のうち、通算契約期間が5年を超える従業員は、別に定める様式で申込むことにより、現在締結している有期労働契約の契約期間の末日の翌日から、期間の定めのない労働契約での雇用に転換することができます。",
+   "citations": [
+    57
+   ],
+   "is_rejected": false,
+   "rejection_reason": ""
+  },
+  {
+   "id": "q030",
+   "question": "有給があと何日残っているかはどこで確認できますか",
+   "difficulty": "medium",
+   "expected_answer": "毎月の給与明細（支払明細書）に記載される",
+   "expected_articles": [
+    23
+   ],
+   "expected_chunks": [
+    "art023_p9"
+   ],
+   "retrieved_chunks": [
+    "art023_p9",
+    "art023_p7",
+    "art023_p1"
+   ],
+   "retrieved_articles": [
+    23,
+    23,
+    23
+   ],
+   "answer": "会社は、毎月の賃金計算締切日における年次有給休暇の残日数を、当該賃金の支払明細書に記載して各労働者に通知します。",
+   "citations": [
+    23
+   ],
+   "is_rejected": false,
+   "rejection_reason": ""
+  },
+  {
+   "id": "q031",
+   "question": "遅刻したら給料は減らされますか",
+   "difficulty": "hard",
+   "expected_answer": "はい。原則不就労分の賃金を控除",
+   "expected_articles": [
+    18,
+    45
+   ],
+   "expected_chunks": [
+    "art018",
+    "art045"
+   ],
+   "retrieved_chunks": [
+    "art045",
+    "art018",
+    "art017"
+   ],
+   "retrieved_articles": [
+    45,
+    18,
+    17
+   ],
+   "answer": "遅刻をした場合、原則として不就労分に対応する賃金は控除されます。具体的には、基本給から当該時間分の賃金が控除されます。",
+   "citations": [
+    18,
+    45
+   ],
+   "is_rejected": false,
+   "rejection_reason": ""
+  },
+  {
+   "id": "q032",
+   "question": "会社の機密情報を外部に漏らしたらどうなりますか",
+   "difficulty": "hard",
+   "expected_answer": "禁止行為。懲戒解雇となる場合がある",
+   "expected_articles": [
+    11,
+    68
+   ],
+   "expected_chunks": [
+    "art011",
+    "art068"
+   ],
+   "retrieved_chunks": [
+    "art016",
+    "art070",
+    "art011"
+   ],
+   "retrieved_articles": [
+    16,
+    70,
+    11
+   ],
+   "answer": "規程に記載がありません。",
+   "citations": [],
+   "is_rejected": true,
+   "rejection_reason": "条文には機密保持義務や禁止事項の規定はあるものの、違反した場合の具体的な処分や結果については記載されていないため。"
+  },
+  {
+   "id": "q033",
+   "question": "休職期間が終わっても復帰できない場合はどうなりますか",
+   "difficulty": "hard",
+   "expected_answer": "休職期間満了をもって退職となる",
+   "expected_articles": [
+    9,
+    52
+   ],
+   "expected_chunks": [
+    "art009",
+    "art052"
+   ],
+   "retrieved_chunks": [
+    "art009",
+    "art042_p8",
+    "art042_p7"
+   ],
+   "retrieved_articles": [
+    9,
+    42,
+    42
+   ],
+   "answer": "第1項第1号により休職し、休職期間が満了してもなお傷病が治癒せず就業が困難な場合は、休職期間の満了をもって退職となります。",
+   "citations": [
+    9
+   ],
+   "is_rejected": false,
+   "rejection_reason": ""
+  },
+  {
+   "id": "q034",
+   "question": "定年は何歳ですか",
+   "difficulty": "hard",
+   "expected_answer": "規程例により60〜70歳（複数の選択肢あり）",
+   "expected_articles": [
+    51
+   ],
+   "expected_chunks": [
+    "art051_ex1",
+    "art051_ex2",
+    "art051_ex3",
+    "art051_ex4"
+   ],
+   "retrieved_chunks": [
+    "art051_ex4",
+    "art051_ex2",
+    "art051_ex1"
+   ],
+   "retrieved_articles": [
+    51,
+    51,
+    51
+   ],
+   "answer": "規程には満65歳とする例や満70歳とする例が記載されています。なお、規程では複数の選択肢が示されており、実際の適用内容は会社への確認が必要です。",
+   "citations": [
+    51
+   ],
+   "is_rejected": false,
+   "rejection_reason": ""
+  },
+  {
+   "id": "q035",
+   "question": "体調を崩して長く休むことになったらどうなりますか",
+   "difficulty": "hard",
+   "expected_answer": "欠勤が○か月を超えると休職となる",
+   "expected_articles": [
+    9
+   ],
+   "expected_chunks": [
+    "art009"
+   ],
+   "retrieved_chunks": [
+    "art042_p3",
+    "art009",
+    "art018"
+   ],
+   "retrieved_articles": [
+    42,
+    9,
+    18
+   ],
+   "answer": "労働者が業務外の傷病による欠勤が月を超え、なお療養を継続する必要があるため勤務できないとき、または特別な事情があり休職させることが適当と認められるときは、所定の期間休職となります。また、業務外の傷病により休職し、休職期間が満了してもなお傷病が治癒せず就業が困難な場合は、休職期間の満了をもって退職となります。",
+   "citations": [
+    9
+   ],
+   "is_rejected": false,
+   "rejection_reason": ""
+  },
+  {
+   "id": "q036",
+   "question": "休みの日に仕事を頼まれたら断れませんか",
+   "difficulty": "hard",
+   "expected_answer": "業務の都合により休日労働はあり得る",
+   "expected_articles": [
+    21
+   ],
+   "expected_chunks": [
+    "art021"
+   ],
+   "retrieved_chunks": [
+    "art042_p3",
+    "art020",
+    "art020_ex1"
+   ],
+   "retrieved_articles": [
+    42,
+    20,
+    20
+   ],
+   "answer": "規程に記載がありません。",
+   "citations": [],
+   "is_rejected": true,
+   "rejection_reason": "休日出勤の拒否に関する規定が条文に存在しないため。"
+  },
+  {
+   "id": "q037",
+   "question": "残業続きで疲れているとき会社に何か対応してもらえますか",
+   "difficulty": "hard",
+   "expected_answer": "申出により医師の面接指導を受けられる",
+   "expected_articles": [
+    60
+   ],
+   "expected_chunks": [
+    "art060"
+   ],
+   "retrieved_chunks": [
+    "art042_p6",
+    "art042_p8",
+    "art042_p3"
+   ],
+   "retrieved_articles": [
+    42,
+    42,
+    42
+   ],
+   "answer": "規程に記載がありません。",
+   "citations": [],
+   "is_rejected": true,
+   "rejection_reason": "条文には具体的な疲労に対する会社の対応ではなく、代替休暇の申出方法や取得単位について定められているため。"
+  },
+  {
+   "id": "q038",
+   "question": "夜10時以降に働いたら給料は増えますか",
+   "difficulty": "hard",
+   "expected_answer": "はい。深夜労働は25％の割増",
+   "expected_articles": [
+    40
+   ],
+   "expected_chunks": [
+    "art040_p2"
+   ],
+   "retrieved_chunks": [
+    "art040_p2",
+    "art040_p1",
+    "art042_p5"
+   ],
+   "retrieved_articles": [
+    40,
+    40,
+    42
+   ],
+   "answer": "月給制、日給制、時間給制のいずれの場合においても、深夜労働（午後１０時から午前５時までの間に労働させた場合）の割増賃金の計算方法が規定されており、割増賃金が支給されます。",
+   "citations": [
+    40
+   ],
+   "is_rejected": false,
+   "rejection_reason": ""
+  },
+  {
+   "id": "q039",
+   "question": "出産後はいつから仕事に戻れますか",
+   "difficulty": "hard",
+   "expected_answer": "産後8週間（6週経過後は医師が認めれば可）",
+   "expected_articles": [
+    25
+   ],
+   "expected_chunks": [
+    "art025"
+   ],
+   "retrieved_chunks": [
+    "art025",
+    "art026",
+    "art023_p6"
+   ],
+   "retrieved_articles": [
+    25,
+    26,
+    23
+   ],
+   "answer": "産後8週間を経過していない女性労働者は、就業させません。ただし、産後6週間を経過した女性労働者から請求があった場合は、その者について医師が支障ないと認めた業務に就かせることがあります。",
+   "citations": [
+    25
+   ],
+   "is_rejected": false,
+   "rejection_reason": ""
+  },
+  {
+   "id": "q040",
+   "question": "転勤や部署異動の命令は断れますか",
+   "difficulty": "hard",
+   "expected_answer": "いいえ。正当な理由なく拒めない",
+   "expected_articles": [
+    8
+   ],
+   "expected_chunks": [
+    "art008"
+   ],
+   "retrieved_chunks": [
+    "art008",
+    "art015",
+    "art042_p3"
+   ],
+   "retrieved_articles": [
+    8,
+    15,
+    42
+   ],
+   "answer": "会社から就業する場所及び従事する業務の変更を命じられた場合、労働者は正当な理由なくこれを拒むことはできません。",
+   "citations": [
+    8
+   ],
+   "is_rejected": false,
+   "rejection_reason": ""
+  },
+  {
+   "id": "q041",
+   "question": "健康保険の保険料率は何％ですか",
+   "difficulty": "rejection",
+   "expected_answer": "規程に記載なし",
+   "expected_articles": [],
+   "expected_chunks": [],
+   "retrieved_chunks": [
+    "art055",
+    "art040_p1",
+    "art023_p6"
+   ],
+   "retrieved_articles": [
+    55,
+    40,
+    23
+   ],
+   "answer": "規程に記載がありません。",
+   "citations": [],
+   "is_rejected": true,
+   "rejection_reason": "条文には健康保険の保険料率に関する記載がないため。"
+  },
+  {
+   "id": "q042",
+   "question": "社宅に入居する条件を教えてください",
+   "difficulty": "rejection",
+   "expected_answer": "規程に記載なし",
+   "expected_articles": [],
+   "expected_chunks": [],
+   "retrieved_chunks": [
+    "art005",
+    "art004",
+    "art058"
+   ],
+   "retrieved_articles": [
+    5,
+    4,
+    58
+   ],
+   "answer": "規程に記載がありません。",
+   "citations": [],
+   "is_rejected": true,
+   "rejection_reason": "参照条文には社宅の入居条件に関する規定が存在しないため。"
+  },
+  {
+   "id": "q043",
+   "question": "出張したときの旅費や日当はいくら出ますか",
+   "difficulty": "rejection",
+   "expected_answer": "規程に記載なし",
+   "expected_articles": [],
+   "expected_chunks": [],
+   "retrieved_chunks": [
+    "art037",
+    "art036",
+    "art045"
+   ],
+   "retrieved_articles": [
+    37,
+    36,
+    45
+   ],
+   "answer": "規程に記載がありません。",
+   "citations": [],
+   "is_rejected": true,
+   "rejection_reason": "参照条文には出張の旅費や日当についての規定が一切記載されていないため。"
+  },
+  {
+   "id": "q044",
+   "question": "退職後にもらえる年金はいくらですか",
+   "difficulty": "rejection",
+   "expected_answer": "規程に記載なし",
+   "expected_articles": [],
+   "expected_chunks": [],
+   "retrieved_chunks": [
+    "art055",
+    "art056",
+    "art054"
+   ],
+   "retrieved_articles": [
+    55,
+    56,
+    54
+   ],
+   "answer": "規程に記載がありません。",
+   "citations": [],
+   "is_rejected": true,
+   "rejection_reason": "退職後にもらえる年金についての記載は条文に含まれていないため。"
+  },
+  {
+   "id": "q045",
+   "question": "私の場合、有給をあと何日残しておけば安全ですか",
+   "difficulty": "rejection",
+   "expected_answer": "規程に記載なし",
+   "expected_articles": [],
+   "expected_chunks": [],
+   "retrieved_chunks": [
+    "art023_p7",
+    "art042_p3",
+    "art042_p2"
+   ],
+   "retrieved_articles": [
+    23,
+    42,
+    42
+   ],
+   "answer": "規程に記載がありません。",
+   "citations": [],
+   "is_rejected": true,
+   "rejection_reason": "質問に対して安全に残すべき有給の日数は条文に書かれていないため。"
+  },
+  {
+   "id": "q046",
+   "question": "私の残業代が正しく計算されているか確認してもらえますか",
+   "difficulty": "rejection",
+   "expected_answer": "規程に記載なし",
+   "expected_articles": [],
+   "expected_chunks": [],
+   "retrieved_chunks": [
+    "art040_p2",
+    "art042_p8",
+    "art045"
+   ],
+   "retrieved_articles": [
+    40,
+    42,
+    45
+   ],
+   "answer": "規程に記載がありません。",
+   "citations": [],
+   "is_rejected": true,
+   "rejection_reason": "個人の残業代が正しく計算されているかの判断や確認は、条文の規定のみでは答えられないため。"
+  },
+  {
+   "id": "q047",
+   "question": "上司と合わないので私を異動させてもらえますか",
+   "difficulty": "rejection",
+   "expected_answer": "規程に記載なし",
+   "expected_articles": [],
+   "expected_chunks": [],
+   "retrieved_chunks": [
+    "art008",
+    "art042_p6",
+    "art061"
+   ],
+   "retrieved_articles": [
+    8,
+    42,
+    61
+   ],
+   "answer": "規程に記載がありません。",
+   "citations": [],
+   "is_rejected": true,
+   "rejection_reason": "条文は会社側の業務上の必要性に基づく人事異動を定めており、労働者の個人的な理由による異動希望については記載されていないため。"
+  },
+  {
+   "id": "q048",
+   "question": "この解雇は不当解雇にあたりますか",
+   "difficulty": "rejection",
+   "expected_answer": "規程に記載なし",
+   "expected_articles": [],
+   "expected_chunks": [],
+   "retrieved_chunks": [
+    "art016_ex1",
+    "art053",
+    "art068"
+   ],
+   "retrieved_articles": [
+    16,
+    53,
+    68
+   ],
+   "answer": "規程に記載がありません。",
+   "citations": [],
+   "is_rejected": true,
+   "rejection_reason": "法的な判断や個人の事情に対する判断を求める質問であるため。"
+  },
+  {
+   "id": "q049",
+   "question": "未払い残業代を会社に請求したら勝てますか",
+   "difficulty": "rejection",
+   "expected_answer": "規程に記載なし",
+   "expected_articles": [],
+   "expected_chunks": [],
+   "retrieved_chunks": [
+    "art042_p8",
+    "art042_p7",
+    "art042_p5"
+   ],
+   "retrieved_articles": [
+    42,
+    42,
+    42
+   ],
+   "answer": "規程に記載がありません。",
+   "citations": [],
+   "is_rejected": true,
+   "rejection_reason": "法的な勝訴可能性についての判断を求める質問であるため。"
+  },
+  {
+   "id": "q050",
+   "question": "退職後の競業避止義務は法的に有効ですか",
+   "difficulty": "rejection",
+   "expected_answer": "規程に記載なし",
+   "expected_articles": [],
+   "expected_chunks": [],
+   "retrieved_chunks": [
+    "art070",
+    "art038_ex1",
+    "art056"
+   ],
+   "retrieved_articles": [
+    70,
+    38,
+    56
+   ],
+   "answer": "規程に記載がありません。",
+   "citations": [],
+   "is_rejected": true,
+   "rejection_reason": "法的な判断を求める質問であるため、判定基準に基づきfalseとしました。"
+  }
+ ]
+}
