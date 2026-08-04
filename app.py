@@ -35,14 +35,8 @@ def get_api_key() -> str | None:
 
 @st.cache_resource(show_spinner="検索モデルを読み込んでいます(初回のみ約1分)…")
 def load_resources():
-    import json
-    import faiss
-    from sentence_transformers import SentenceTransformer
-    index = faiss.read_index("data/index/kitei.faiss")
-    with open("data/index/meta.json", encoding="utf-8") as f:
-        meta = json.load(f)
-    model = SentenceTransformer("cl-nagoya/ruri-v3-310m", device="cpu")
-    return index, meta, model
+    from src.retriever import Retriever
+    return Retriever(ROOT)
 
 
 st.title("就業規則QA(モデル就業規則版)")
@@ -57,7 +51,7 @@ if not api_key:
     st.error("APIキーが設定されていません。管理者にお問い合わせください。")
     st.stop()
 
-index, meta, model = load_resources()
+retriever = load_resources()
 
 question = st.text_input(
     "質問を入力してください",
@@ -65,11 +59,8 @@ question = st.text_input(
 )
 
 if question:
-    import numpy as np
     with st.spinner("条文を検索しています…"):
-        q_vec = model.encode([QUERY_PREFIX + question], normalize_embeddings=True)
-        scores, ids = index.search(np.asarray(q_vec, dtype="float32"), TOPK)
-        top = [meta[i] for i in ids[0]]
+        top = retriever.search(question, TOPK)
     try:
         with st.spinner("回答を作成しています…"):
             gen = Generator(api_key=api_key)
@@ -107,7 +98,6 @@ if question:
                 st.text(c["text"])
 
     with st.expander("検索結果の詳細(上位5件)"):
-        for r, (i, s) in enumerate(zip(ids[0], scores[0]), start=1):
-            c = meta[i]
+        for r, c in enumerate(top, start=1):
             st.write(f"{r}. 第{c['article_num']}条({c['article_heading']}) "
-                     f"[{c['kind']}] スコア {s:.4f}")
+                     f"[{c['kind']}] スコア {c['score']:.4f}")
