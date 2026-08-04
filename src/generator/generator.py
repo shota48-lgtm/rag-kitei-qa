@@ -35,10 +35,24 @@ def format_contexts(chunks: list[dict]) -> str:
     return "\n\n".join(parts)
 
 
+# 生成パラメータの固定(2026-08-04、再現性確保のため)。
+# 出典: https://ai.google.dev/api/generate-content (GenerationConfig)
+# - temperature 0: 貪欲選択で揺らぎを排除
+# - topP 1 / candidateCount 1: サンプリング系を固定(temperature 0では実質不使用)
+# - topK: 既定値のまま(temperature 0 では選択に影響しないため未指定)
+# - seed: 公式ドキュメントのGenerationConfigに記載が確認できないため未使用
+GENERATION_CONFIG = {
+    "response_mime_type": "application/json",
+    "temperature": 0,
+    "topP": 1,
+    "candidateCount": 1,
+}
+
+
 class Generator:
-    def __init__(self, api_key: str | None = None):
+    def __init__(self, api_key: str | None = None, answer_prompt: str = "answer.txt"):
         self.api_key = api_key or os.environ["GEMINI_API_KEY"]
-        self.answer_tpl = _load_prompt("answer.txt")
+        self.answer_tpl = _load_prompt(answer_prompt)
         self.reject_tpl = _load_prompt("reject.txt")
         self.request_count = 0
         self.prompt_tokens = []  # リクエストごとの入力トークン数(usageMetadata)
@@ -53,7 +67,7 @@ class Generator:
             headers={"x-goog-api-key": self.api_key,
                      "Content-Type": "application/json"},
             json={"contents": [{"parts": [{"text": prompt}]}],
-                  "generationConfig": {"response_mime_type": "application/json"}},
+                  "generationConfig": GENERATION_CONFIG},
             timeout=120,
         )
         self._last_request_at = time.monotonic()

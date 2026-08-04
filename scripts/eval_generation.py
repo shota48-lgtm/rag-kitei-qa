@@ -29,6 +29,8 @@ def main():
     ap.add_argument("--mode", required=True, choices=["4a", "4b"])
     ap.add_argument("--topk", type=int, default=3)
     ap.add_argument("--tag", default="")
+    ap.add_argument("--prompt", default="answer.txt",
+                    help="answer系プロンプトファイル名(prompts/配下)")
     args = ap.parse_args()
     TOPK = args.topk
 
@@ -46,7 +48,7 @@ def main():
                           normalize_embeddings=True)
     _, ids = index.search(np.asarray(q_vecs, dtype="float32"), TOPK)
 
-    gen = Generator()
+    gen = Generator(answer_prompt=args.prompt)
     results = []
     for qi, q in enumerate(qs):
         top = [chunks[i] for i in ids[qi]]
