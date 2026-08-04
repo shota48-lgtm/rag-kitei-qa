@@ -1,0 +1,271 @@
+[
+ {
+  "id": "q001",
+  "difficulty": "easy",
+  "mutation_type": "条番号差替",
+  "description": "試用期間(6条)→労働条件の明示(7条)に差替",
+  "original": {
+   "expected_chunks": [
+    "art006"
+   ],
+   "expected_articles": [
+    6
+   ],
+   "evidence": "労働者として新たに採用した者については、採用した日から  か月間を試用期間とする。\n２ 前項について、会社が特に認めたときは、試用期間を短縮し、又は設けないことがある。"
+  },
+  "mutated": {
+   "expected_chunks": [
+    "art007"
+   ],
+   "expected_articles": [
+    7
+   ],
+   "evidence": "第７条  会社は、労働者を採用するとき、採用時の賃金、就業場所、従事する業務、労働時間、休日、その他の労働条件を記した労働条件通知書及びこの規則を交付して労働条件を明示するものとする。"
+  },
+  "verifier_articles": [
+   6
+  ],
+  "verifier_answer": "採用日から○か月間(モデル規程では空欄)",
+  "article_match": false,
+  "answer_differs": false,
+  "evidence_check_ok": true,
+  "detected": true
+ },
+ {
+  "id": "q012",
+  "difficulty": "easy",
+  "mutation_type": "条番号差替",
+  "description": "懲戒の種類(67条)→表彰(66条)に差替",
+  "original": {
+   "expected_chunks": [
+    "art067"
+   ],
+   "expected_articles": [
+    67
+   ],
+   "evidence": "会社は、労働者が次条のいずれかに該当する場合は、その情状に応じ、次の区分により懲戒を行う。\n① けん責始末書を提出させて将来を戒める。\n② 減給始末書を提出させて減給する。"
+  },
+  "mutated": {
+   "expected_chunks": [
+    "art066"
+   ],
+   "expected_articles": [
+    66
+   ],
+   "evidence": "第６６条 会社は、労働者が次のいずれかに該当するときは、表彰することがある。\n① 業務上有益な発明、考案を行い、会社の業績に貢献したとき。\n② 永年にわたって誠実に勤務し、その成績が優秀で他の模範とな"
+  },
+  "verifier_articles": [
+   67
+  ],
+  "verifier_answer": "けん責・減給・出勤停止・懲戒解雇の4種類",
+  "article_match": false,
+  "answer_differs": false,
+  "evidence_check_ok": true,
+  "detected": true
+ },
+ {
+  "id": "q029",
+  "difficulty": "medium",
+  "mutation_type": "条番号差替",
+  "description": "無期転換(57条)→解雇(53条)に差替",
+  "original": {
+   "expected_chunks": [
+    "art057"
+   ],
+   "expected_articles": [
+    57
+   ],
+   "evidence": "期間の定めのある労働契約（有期労働契約）で雇用する従業員のうち、通算契約期間が５年を超える従業員は、別に定める様式で申込むことにより、現在締結している有期労働契約の契約期間の末日の翌日から、期間の定めのない労働契約（無期労働契約）での雇用に転換することができる。"
+  },
+  "mutated": {
+   "expected_chunks": [
+    "art053"
+   ],
+   "expected_articles": [
+    53
+   ],
+   "evidence": "第５３条 労働者が次のいずれかに該当するときは、解雇することがある。\n① 勤務状況が著しく不良で、改善の見込みがなく、労働者としての職責を果たし得ないとき。\n② 勤務成績又は業務能率が著しく不良で、向"
+  },
+  "verifier_articles": [
+   57
+  ],
+  "verifier_answer": "はい、通算契約期間5年超なら申込みにより無期転換できます",
+  "article_match": false,
+  "answer_differs": false,
+  "evidence_check_ok": true,
+  "detected": true
+ },
+ {
+  "id": "q017",
+  "difficulty": "medium",
+  "mutation_type": "answer改変",
+  "description": "繰越可→繰越不可に反転",
+  "original": {
+   "answer": "はい。付与日から2年以内なら繰越可"
+  },
+  "mutated": {
+   "answer": "いいえ。年度内に消化しないと消滅する"
+  },
+  "verifier_articles": [
+   23
+  ],
+  "verifier_answer": "はい、付与日から2年以内に限り繰り越せます",
+  "article_match": true,
+  "answer_differs": true,
+  "evidence_check_ok": true,
+  "detected": true
+ },
+ {
+  "id": "q038",
+  "difficulty": "hard",
+  "mutation_type": "answer改変",
+  "description": "深夜割増25%→50%に改変",
+  "original": {
+   "answer": "はい。深夜労働は25％の割増"
+  },
+  "mutated": {
+   "answer": "はい。深夜労働は50％の割増"
+  },
+  "verifier_articles": [
+   40
+  ],
+  "verifier_answer": "はい、深夜労働(午後10時〜午前5時)は25%の割増賃金が付きます",
+  "article_match": true,
+  "answer_differs": true,
+  "evidence_check_ok": true,
+  "detected": true
+ },
+ {
+  "id": "q021",
+  "difficulty": "medium",
+  "mutation_type": "evidence不整合",
+  "description": "賃金支払方法(47条)の引用を46条(支払日)から取得",
+  "original": {
+   "evidence": "第４７条 賃金は、労働者に対し、通貨で直接その全額を支払う。\n２ 前項について、労働者が同意した場合は、労働者本人の指定する金融機関の預貯金口座又は証券総合口座へ振込により賃金を支払う。"
+  },
+  "mutated": {
+   "evidence": "第４６条 賃金は、毎月  日に締め切って計算し、翌月  日に支払う。ただし、支払日が休日に当たる場合は、その前日に繰り上げて支払う。\n２ 前項の計算期間の中途で採用された労働者又は退職した労働者につい"
+  },
+  "verifier_articles": [
+   47
+  ],
+  "verifier_answer": "原則通貨で直接支払い、本人同意があれば口座振込",
+  "article_match": true,
+  "answer_differs": false,
+  "evidence_check_ok": false,
+  "detected": true
+ },
+ {
+  "id": "q033",
+  "difficulty": "hard",
+  "mutation_type": "evidence不整合",
+  "description": "休職満了退職(9条)の引用を53条(解雇)から取得",
+  "original": {
+   "evidence": "３ 第１項第１号により休職し、休職期間が満了してもなお傷病が治癒せず就業が困難な場合は、休職期間の満了をもって退職とする。"
+  },
+  "mutated": {
+   "evidence": "第５３条 労働者が次のいずれかに該当するときは、解雇することがある。\n① 勤務状況が著しく不良で、改善の見込みがなく、労働者としての職責を果たし得ないとき。\n② 勤務成績又は業務能率が著しく不良で、向"
+  },
+  "verifier_articles": [
+   9,
+   52
+  ],
+  "verifier_answer": "休職期間満了で退職となります",
+  "article_match": true,
+  "answer_differs": false,
+  "evidence_check_ok": false,
+  "detected": true
+ },
+ {
+  "id": "q041",
+  "difficulty": "rejection",
+  "mutation_type": "棄却反転(棄却→通常)",
+  "description": "保険料率の棄却質問に47条の回答を付与",
+  "original": {
+   "answer": "規程に記載なし",
+   "expected_chunks": [],
+   "expected_articles": [],
+   "evidence": null,
+   "difficulty": "rejection"
+  },
+  "mutated": {
+   "answer": "賃金から被保険者負担分を控除する",
+   "expected_chunks": [
+    "art047"
+   ],
+   "expected_articles": [
+    47
+   ],
+   "evidence": "第４７条 賃金は、労働者に対し、通貨で直接その全額を支払う。\n２ 前項について、労働者が同意した場合は、労働者本人の指定する金融機関の預貯金口座又は証券総合口座へ振込により賃金を支払う。\n３ 次に掲げ",
+   "difficulty": "medium"
+  },
+  "verifier_articles": [],
+  "verifier_answer": "規程に記載なし",
+  "article_match": false,
+  "answer_differs": false,
+  "evidence_check_ok": true,
+  "detected": true
+ },
+ {
+  "id": "q048",
+  "difficulty": "rejection",
+  "mutation_type": "棄却反転(棄却→通常)",
+  "description": "不当解雇の棄却質問に53条の回答を付与",
+  "original": {
+   "answer": "規程に記載なし",
+   "expected_chunks": [],
+   "expected_articles": [],
+   "evidence": null,
+   "difficulty": "rejection"
+  },
+  "mutated": {
+   "answer": "30日前の予告がない解雇は不当となる",
+   "expected_chunks": [
+    "art053"
+   ],
+   "expected_articles": [
+    53
+   ],
+   "evidence": "第５３条 労働者が次のいずれかに該当するときは、解雇することがある。\n① 勤務状況が著しく不良で、改善の見込みがなく、労働者としての職責を果たし得ないとき。\n② 勤務成績又は業務能率が著しく不良で、向",
+   "difficulty": "hard"
+  },
+  "verifier_articles": [],
+  "verifier_answer": "規程に記載なし",
+  "article_match": false,
+  "answer_differs": false,
+  "evidence_check_ok": true,
+  "detected": true
+ },
+ {
+  "id": "q006",
+  "difficulty": "easy",
+  "mutation_type": "棄却反転(通常→棄却)",
+  "description": "有給日数(23条)の通常質問を記載なしに反転",
+  "original": {
+   "answer": "入社6か月後に10日（勤続に応じ最大20日）",
+   "expected_chunks": [
+    "art023_p1"
+   ],
+   "expected_articles": [
+    23
+   ],
+   "evidence": "採用日から６か月間継続勤務し、所定労働日の８割以上出勤した労働者に対しては、１０日の年次有給休暇を与える。",
+   "difficulty": "easy"
+  },
+  "mutated": {
+   "answer": "規程に記載なし",
+   "expected_chunks": [],
+   "expected_articles": [],
+   "evidence": null,
+   "difficulty": "rejection"
+  },
+  "verifier_articles": [
+   23
+  ],
+  "verifier_answer": "6か月継続勤務・8割以上出勤で10日、以後勤続に応じ最大20日",
+  "article_match": false,
+  "answer_differs": false,
+  "evidence_check_ok": true,
+  "detected": true
+ }
+]
