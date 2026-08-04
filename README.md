@@ -189,6 +189,23 @@ docker compose up -d
 
 なお、公開デモのデプロイに Docker は使っていない。デプロイ先の Streamlit Community Cloud が Docker 非対応であり、無料で Docker コンテナをホストできる選択肢がなかったためである(コンテナ化は実行環境の再現性担保と MCP サーバの実行環境として残している)。
 
+### MCP サーバとしての利用(Claude Code から検索を呼ぶ)
+
+本プロジェクトの条文検索は MCP(Model Context Protocol)サーバとしても公開している(`mcp_server.py`、stdio トランスポート、SDK: mcp==2.0.0)。
+
+- `search_kitei` — 条文の意味検索。**Gemini API を消費しない。** 条文さえ取得できれば回答は呼び出し側の LLM(Claude)自身が組み立てられるため、生成APIを経由しない設計を基本としている
+- `answer_kitei` — 検索+Gemini による回答生成(API消費あり。通常は不要)
+
+接続方法(リポジトリ直下に `.mcp.json` を同梱済み):
+
+```
+pip install -r requirements-mcp.txt
+:: このリポジトリで claude を起動すると .mcp.json の kitei-qa が検出される(初回は承認が必要)
+claude mcp list   :: kitei-qa - ✔ Connected と表示されれば成功
+```
+
+`.mcp.json` の Python パスは Windows 形式(`.venv/Scripts/python.exe`)のため、macOS/Linux では `.venv/bin/python` に読み替えること。
+
 ## リポジトリ構成
 
 - `app.py` — Streamlit アプリ本体

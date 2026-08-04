@@ -1,0 +1,4 @@
+# MCPサーバ(mcp_server.py)を使う場合のみ必要な依存
+# Streamlit Community Cloud のデプロイには不要のため requirements.txt から分離している
+-r requirements.txt
+mcp==2.0.0
