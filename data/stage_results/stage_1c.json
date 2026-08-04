@@ -1,0 +1,1706 @@
+{
+ "metrics": {
+  "stage": "1c",
+  "corpus_size": 102,
+  "n": 40,
+  "recall@1": 0.825,
+  "recall@3": 0.925,
+  "recall@5": 0.95,
+  "recall@10": 0.975,
+  "mrr": 0.8812,
+  "recall@5_by_difficulty": {
+   "easy": "15/15",
+   "medium": "14/15",
+   "hard": "9/10"
+  },
+  "peak_rss_mb": 3419.4
+ },
+ "results": [
+  {
+   "id": "q001",
+   "question": "試用期間はどれくらいですか",
+   "difficulty": "easy",
+   "category": "採用・試用",
+   "expected": [
+    "art006"
+   ],
+   "rank": 1,
+   "top5": [
+    {
+     "chunk_id": "art006",
+     "article": 6,
+     "heading": "試用期間",
+     "kind": "条文本体"
+    },
+    {
+     "chunk_id": "art042_p3",
+     "article": 42,
+     "heading": "代替休暇",
+     "kind": "条文本体"
+    },
+    {
+     "chunk_id": "art023_p2",
+     "article": 23,
+     "heading": "年次有給休暇",
+     "kind": "条文本体"
+    },
+    {
+     "chunk_id": "art023_p1",
+     "article": 23,
+     "heading": "年次有給休暇",
+     "kind": "条文本体"
+    },
+    {
+     "chunk_id": "art029",
+     "article": 29,
+     "heading": "不妊治療休暇",
+     "kind": "条文本体"
+    }
+   ]
+  },
+  {
+   "id": "q002",
+   "question": "慶弔休暇はどんなときにもらえますか",
+   "difficulty": "easy",
+   "category": "休暇",
+   "expected": [
+    "art030"
+   ],
+   "rank": 1,
+   "top5": [
+    {
+     "chunk_id": "art030",
+     "article": 30,
+     "heading": "慶弔休暇",
+     "kind": "条文本体"
+    },
+    {
+     "chunk_id": "art042_p3",
+     "article": 42,
+     "heading": "代替休暇",
+     "kind": "条文本体"
+    },
+    {
+     "chunk_id": "art042_p2",
+     "article": 42,
+     "heading": "代替休暇",
+     "kind": "条文本体"
+    },
+    {
+     "chunk_id": "art042_p6",
+     "article": 42,
+     "heading": "代替休暇",
+     "kind": "条文本体"
+    },
+    {
+     "chunk_id": "art023_p3",
+     "article": 23,
+     "heading": "年次有給休暇",
+     "kind": "条文本体"
+    }
+   ]
+  },
+  {
+   "id": "q003",
+   "question": "退職金はいつ支払われますか",
+   "difficulty": "easy",
+   "category": "退職金",
+   "expected": [
+    "art056"
+   ],
+   "rank": 1,
+   "top5": [
+    {
+     "chunk_id": "art056",
+     "article": 56,
+     "heading": "退職金の支払方法及び支払時期",
+     "kind": "条文本体"
+    },
+    {
+     "chunk_id": "art055",
+     "article": 55,
+     "heading": "退職金の額",
+     "kind": "条文本体"
+    },
+    {
+     "chunk_id": "art054",
+     "article": 54,
+     "heading": "退職金の支給",
+     "kind": "条文本体"
+    },
+    {
+     "chunk_id": "art042_p7",
+     "article": 42,
+     "heading": "代替休暇",
+     "kind": "条文本体"
+    },
+    {
+     "chunk_id": "art042_p8",
+     "article": 42,
+     "heading": "代替休暇",
+     "kind": "条文本体"
+    }
+   ]
+  },
+  {
+   "id": "q004",
+   "question": "健康診断は年に何回ありますか",
+   "difficulty": "easy",
+   "category": "安全衛生",
+   "expected": [
+    "art059"
+   ],
+   "rank": 1,
+   "top5": [
+    {
+     "chunk_id": "art059",
+     "article": 59,
+     "heading": "健康診断",
+     "kind": "条文本体"
+    },
+    {
+     "chunk_id": "art061",
+     "article": 61,
+     "heading": "ストレスチェック",
+     "kind": "条文本体"
+    },
+    {
+     "chunk_id": "art060",
+     "article": 60,
+     "heading": "長時間労働者に対する面接指導",
+     "kind": "条文本体"
+    },
+    {
+     "chunk_id": "art026",
+     "article": 26,
+     "heading": "母性健康管理の措置",
+     "kind": "条文本体"
+    },
+    {
+     "chunk_id": "art029",
+     "article": 29,
+     "heading": "不妊治療休暇",
+     "kind": "条文本体"
+    }
+   ]
+  },
+  {
+   "id": "q005",
+   "question": "副業はできますか",
+   "difficulty": "easy",
+   "category": "副業",
+   "expected": [
+    "art070"
+   ],
+   "rank": 2,
+   "top5": [
+    {
+     "chunk_id": "art038_ex1",
+     "article": 38,
+     "heading": "参考",
+     "kind": "記入例"
+    },
+    {
+     "chunk_id": "art070",
+     "article": 70,
+     "heading": "副業・兼業",
+     "kind": "条文本体"
+    },
+    {
+     "chunk_id": "art042_p3",
+     "article": 42,
+     "heading": "代替休暇",
+     "kind": "条文本体"
+    },
+    {
+     "chunk_id": "art019",
+     "article": 19,
+     "heading": "労働時間及び休憩時間",
+     "kind": "条文本体"
+    },
+    {
+     "chunk_id": "art042_p2",
+     "article": 42,
+     "heading": "代替休暇",
+     "kind": "条文本体"
+    }
+   ]
+  },
+  {
+   "id": "q006",
+   "question": "年次有給休暇は何日もらえますか",
+   "difficulty": "easy",
+   "category": "有給休暇",
+   "expected": [
+    "art023_p1"
+   ],
+   "rank": 1,
+   "top5": [
+    {
+     "chunk_id": "art023_p1",
+     "article": 23,
+     "heading": "年次有給休暇",
+     "kind": "条文本体"
+    },
+    {
+     "chunk_id": "art023_p2",
+     "article": 23,
+     "heading": "年次有給休暇",
+     "kind": "条文本体"
+    },
+    {
+     "chunk_id": "art023_p7",
+     "article": 23,
+     "heading": "年次有給休暇",
+     "kind": "条文本体"
+    },
+    {
+     "chunk_id": "art043",
+     "article": 43,
+     "heading": "休暇等の賃金",
+     "kind": "条文本体"
+    },
+    {
+     "chunk_id": "art042_p2",
+     "article": 42,
+     "heading": "代替休暇",
+     "kind": "条文本体"
+    }
+   ]
+  },
+  {
+   "id": "q007",
+   "question": "給料はいつ支払われますか",
+   "difficulty": "easy",
+   "category": "賃金支払",
+   "expected": [
+    "art046"
+   ],
+   "rank": 1,
+   "top5": [
+    {
+     "chunk_id": "art046",
+     "article": 46,
+     "heading": "賃金の計算期間及び支払日",
+     "kind": "条文本体"
+    },
+    {
+     "chunk_id": "art043",
+     "article": 43,
+     "heading": "休暇等の賃金",
+     "kind": "条文本体"
+    },
+    {
+     "chunk_id": "art023_p9",
+     "article": 23,
+     "heading": "年次有給休暇",
+     "kind": "条文本体"
+    },
+    {
+     "chunk_id": "art019",
+     "article": 19,
+     "heading": "労働時間及び休憩時間",
+     "kind": "条文本体"
+    },
+    {
+     "chunk_id": "art017",
+     "article": 17,
+     "heading": "始業及び終業時刻の記録",
+     "kind": "条文本体"
+    }
+   ]
+  },
+  {
+   "id": "q008",
+   "question": "昇給はいつありますか",
+   "difficulty": "easy",
+   "category": "昇給・賞与",
+   "expected": [
+    "art049"
+   ],
+   "rank": 1,
+   "top5": [
+    {
+     "chunk_id": "art049",
+     "article": 49,
+     "heading": "昇給",
+     "kind": "条文本体"
+    },
+    {
+     "chunk_id": "art046",
+     "article": 46,
+     "heading": "賃金の計算期間及び支払日",
+     "kind": "条文本体"
+    },
+    {
+     "chunk_id": "art037",
+     "article": 37,
+     "heading": "役付手当",
+     "kind": "条文本体"
+    },
+    {
+     "chunk_id": "art066",
+     "article": 66,
+     "heading": "表彰",
+     "kind": "条文本体"
+    },
+    {
+     "chunk_id": "art055",
+     "article": 55,
+     "heading": "退職金の額",
+     "kind": "条文本体"
+    }
+   ]
+  },
+  {
+   "id": "q009",
+   "question": "賞与はもらえますか",
+   "difficulty": "easy",
+   "category": "昇給・賞与",
+   "expected": [
+    "art050"
+   ],
+   "rank": 1,
+   "top5": [
+    {
+     "chunk_id": "art050",
+     "article": 50,
+     "heading": "賞与",
+     "kind": "条文本体"
+    },
+    {
+     "chunk_id": "art055",
+     "article": 55,
+     "heading": "退職金の額",
+     "kind": "条文本体"
+    },
+    {
+     "chunk_id": "art066",
+     "article": 66,
+     "heading": "表彰",
+     "kind": "条文本体"
+    },
+    {
+     "chunk_id": "art042_p3",
+     "article": 42,
+     "heading": "代替休暇",
+     "kind": "条文本体"
+    },
+    {
+     "chunk_id": "art043",
+     "article": 43,
+     "heading": "休暇等の賃金",
+     "kind": "条文本体"
+    }
+   ]
+  },
+  {
+   "id": "q010",
+   "question": "休職になるのはどんなときですか",
+   "difficulty": "easy",
+   "category": "休職",
+   "expected": [
+    "art009"
+   ],
+   "rank": 1,
+   "top5": [
+    {
+     "chunk_id": "art009",
+     "article": 9,
+     "heading": "休職",
+     "kind": "条文本体"
+    },
+    {
+     "chunk_id": "art042_p3",
+     "article": 42,
+     "heading": "代替休暇",
+     "kind": "条文本体"
+    },
+    {
+     "chunk_id": "art043",
+     "article": 43,
+     "heading": "休暇等の賃金",
+     "kind": "条文本体"
+    },
+    {
+     "chunk_id": "art018",
+     "article": 18,
+     "heading": "遅刻、早退、欠勤等",
+     "kind": "条文本体"
+    },
+    {
+     "chunk_id": "art068",
+     "article": 68,
+     "heading": "懲戒の事由",
+     "kind": "条文本体"
+    }
+   ]
+  },
+  {
+   "id": "q011",
+   "question": "表彰されるのはどんなときですか",
+   "difficulty": "easy",
+   "category": "表彰",
+   "expected": [
+    "art066"
+   ],
+   "rank": 1,
+   "top5": [
+    {
+     "chunk_id": "art066",
+     "article": 66,
+     "heading": "表彰",
+     "kind": "条文本体"
+    },
+    {
+     "chunk_id": "art049",
+     "article": 49,
+     "heading": "昇給",
+     "kind": "条文本体"
+    },
+    {
+     "chunk_id": "art050",
+     "article": 50,
+     "heading": "賞与",
+     "kind": "条文本体"
+    },
+    {
+     "chunk_id": "art067",
+     "article": 67,
+     "heading": "懲戒の種類",
+     "kind": "条文本体"
+    },
+    {
+     "chunk_id": "art030",
+     "article": 30,
+     "heading": "慶弔休暇",
+     "kind": "条文本体"
+    }
+   ]
+  },
+  {
+   "id": "q012",
+   "question": "懲戒にはどんな種類がありますか",
+   "difficulty": "easy",
+   "category": "懲戒",
+   "expected": [
+    "art067"
+   ],
+   "rank": 1,
+   "top5": [
+    {
+     "chunk_id": "art067",
+     "article": 67,
+     "heading": "懲戒の種類",
+     "kind": "条文本体"
+    },
+    {
+     "chunk_id": "art068",
+     "article": 68,
+     "heading": "懲戒の事由",
+     "kind": "条文本体"
+    },
+    {
+     "chunk_id": "art032",
+     "article": 32,
+     "heading": "裁判員等のための休暇等",
+     "kind": "条文本体"
+    },
+    {
+     "chunk_id": "art054",
+     "article": 54,
+     "heading": "退職金の支給",
+     "kind": "条文本体"
+    },
+    {
+     "chunk_id": "art042_p3",
+     "article": 42,
+     "heading": "代替休暇",
+     "kind": "条文本体"
+    }
+   ]
+  },
+  {
+   "id": "q013",
+   "question": "育児時間はもらえますか",
+   "difficulty": "easy",
+   "category": "休暇",
+   "expected": [
+    "art027"
+   ],
+   "rank": 1,
+   "top5": [
+    {
+     "chunk_id": "art027",
+     "article": 27,
+     "heading": "育児時間及び生理休暇",
+     "kind": "条文本体"
+    },
+    {
+     "chunk_id": "art042_p3",
+     "article": 42,
+     "heading": "代替休暇",
+     "kind": "条文本体"
+    },
+    {
+     "chunk_id": "art026",
+     "article": 26,
+     "heading": "母性健康管理の措置",
+     "kind": "条文本体"
+    },
+    {
+     "chunk_id": "art009_ex1",
+     "article": 9,
+     "heading": "育児時間及び生理休暇",
+     "kind": "記入例"
+    },
+    {
+     "chunk_id": "art028",
+     "article": 28,
+     "heading": "育児・介護休業、子の看護等休暇等",
+     "kind": "条文本体"
+    }
+   ]
+  },
+  {
+   "id": "q014",
+   "question": "家族手当は誰が対象ですか",
+   "difficulty": "easy",
+   "category": "手当",
+   "expected": [
+    "art035"
+   ],
+   "rank": 1,
+   "top5": [
+    {
+     "chunk_id": "art035",
+     "article": 35,
+     "heading": "家族手当",
+     "kind": "条文本体"
+    },
+    {
+     "chunk_id": "art027",
+     "article": 27,
+     "heading": "育児時間及び生理休暇",
+     "kind": "条文本体"
+    },
+    {
+     "chunk_id": "art030",
+     "article": 30,
+     "heading": "慶弔休暇",
+     "kind": "条文本体"
+    },
+    {
+     "chunk_id": "art037",
+     "article": 37,
+     "heading": "役付手当",
+     "kind": "条文本体"
+    },
+    {
+     "chunk_id": "art042_p3",
+     "article": 42,
+     "heading": "代替休暇",
+     "kind": "条文本体"
+    }
+   ]
+  },
+  {
+   "id": "q015",
+   "question": "裁判員に選ばれたら休暇は取れますか",
+   "difficulty": "easy",
+   "category": "休暇",
+   "expected": [
+    "art032"
+   ],
+   "rank": 1,
+   "top5": [
+    {
+     "chunk_id": "art032",
+     "article": 32,
+     "heading": "裁判員等のための休暇等",
+     "kind": "条文本体"
+    },
+    {
+     "chunk_id": "art042_p3",
+     "article": 42,
+     "heading": "代替休暇",
+     "kind": "条文本体"
+    },
+    {
+     "chunk_id": "art042_p2",
+     "article": 42,
+     "heading": "代替休暇",
+     "kind": "条文本体"
+    },
+    {
+     "chunk_id": "art030",
+     "article": 30,
+     "heading": "慶弔休暇",
+     "kind": "条文本体"
+    },
+    {
+     "chunk_id": "art023_p7",
+     "article": 23,
+     "heading": "年次有給休暇",
+     "kind": "条文本体"
+    }
+   ]
+  },
+  {
+   "id": "q016",
+   "question": "入社してすぐ有給は使えますか",
+   "difficulty": "medium",
+   "category": "有給休暇",
+   "expected": [
+    "art023_p1"
+   ],
+   "rank": 1,
+   "top5": [
+    {
+     "chunk_id": "art023_p1",
+     "article": 23,
+     "heading": "年次有給休暇",
+     "kind": "条文本体"
+    },
+    {
+     "chunk_id": "art023_p7",
+     "article": 23,
+     "heading": "年次有給休暇",
+     "kind": "条文本体"
+    },
+    {
+     "chunk_id": "art043",
+     "article": 43,
+     "heading": "休暇等の賃金",
+     "kind": "条文本体"
+    },
+    {
+     "chunk_id": "art006",
+     "article": 6,
+     "heading": "試用期間",
+     "kind": "条文本体"
+    },
+    {
+     "chunk_id": "art042_p2",
+     "article": 42,
+     "heading": "代替休暇",
+     "kind": "条文本体"
+    }
+   ]
+  },
+  {
+   "id": "q017",
+   "question": "有給を使い切れなかったら翌年に持ち越せますか",
+   "difficulty": "medium",
+   "category": "有給休暇",
+   "expected": [
+    "art023_p7"
+   ],
+   "rank": 1,
+   "top5": [
+    {
+     "chunk_id": "art023_p7",
+     "article": 23,
+     "heading": "年次有給休暇",
+     "kind": "条文本体"
+    },
+    {
+     "chunk_id": "art023_p8",
+     "article": 23,
+     "heading": "年次有給休暇",
+     "kind": "条文本体"
+    },
+    {
+     "chunk_id": "art042_p8",
+     "article": 42,
+     "heading": "代替休暇",
+     "kind": "条文本体"
+    },
+    {
+     "chunk_id": "art023_p4",
+     "article": 23,
+     "heading": "年次有給休暇",
+     "kind": "条文本体"
+    },
+    {
+     "chunk_id": "art042_p7",
+     "article": 42,
+     "heading": "代替休暇",
+     "kind": "条文本体"
+    }
+   ]
+  },
+  {
+   "id": "q018",
+   "question": "有給って1時間単位でも取れるの",
+   "difficulty": "medium",
+   "category": "有給休暇",
+   "expected": [
+    "art024"
+   ],
+   "rank": 1,
+   "top5": [
+    {
+     "chunk_id": "art024",
+     "article": 24,
+     "heading": "年次有給休暇の時間単位での付与",
+     "kind": "条文本体"
+    },
+    {
+     "chunk_id": "art009_ex1",
+     "article": 9,
+     "heading": "育児時間及び生理休暇",
+     "kind": "記入例"
+    },
+    {
+     "chunk_id": "art042_p5",
+     "article": 42,
+     "heading": "代替休暇",
+     "kind": "条文本体"
+    },
+    {
+     "chunk_id": "art042_p3",
+     "article": 42,
+     "heading": "代替休暇",
+     "kind": "条文本体"
+    },
+    {
+     "chunk_id": "art023_p4",
+     "article": 23,
+     "heading": "年次有給休暇",
+     "kind": "条文本体"
+    }
+   ]
+  },
+  {
+   "id": "q019",
+   "question": "会社を辞めたいときはどうすればいいですか",
+   "difficulty": "medium",
+   "category": "退職",
+   "expected": [
+    "art052"
+   ],
+   "rank": 1,
+   "top5": [
+    {
+     "chunk_id": "art052",
+     "article": 52,
+     "heading": "退職",
+     "kind": "条文本体"
+    },
+    {
+     "chunk_id": "art018",
+     "article": 18,
+     "heading": "遅刻、早退、欠勤等",
+     "kind": "条文本体"
+    },
+    {
+     "chunk_id": "art008",
+     "article": 8,
+     "heading": "人事異動",
+     "kind": "条文本体"
+    },
+    {
+     "chunk_id": "art042_p6",
+     "article": 42,
+     "heading": "代替休暇",
+     "kind": "条文本体"
+    },
+    {
+     "chunk_id": "art053",
+     "article": 53,
+     "heading": "解雇",
+     "kind": "条文本体"
+    }
+   ]
+  },
+  {
+   "id": "q020",
+   "question": "退職するとき在職証明のような書類はもらえますか",
+   "difficulty": "medium",
+   "category": "退職",
+   "expected": [
+    "art052"
+   ],
+   "rank": 1,
+   "top5": [
+    {
+     "chunk_id": "art052",
+     "article": 52,
+     "heading": "退職",
+     "kind": "条文本体"
+    },
+    {
+     "chunk_id": "art005",
+     "article": 5,
+     "heading": "採用時の提出書類",
+     "kind": "条文本体"
+    },
+    {
+     "chunk_id": "art056",
+     "article": 56,
+     "heading": "退職金の支払方法及び支払時期",
+     "kind": "条文本体"
+    },
+    {
+     "chunk_id": "art055",
+     "article": 55,
+     "heading": "退職金の額",
+     "kind": "条文本体"
+    },
+    {
+     "chunk_id": "art016",
+     "article": 16,
+     "heading": "個人情報保護",
+     "kind": "条文本体"
+    }
+   ]
+  },
+  {
+   "id": "q021",
+   "question": "給料は現金でもらえますか、それとも振込ですか",
+   "difficulty": "medium",
+   "category": "賃金支払",
+   "expected": [
+    "art047"
+   ],
+   "rank": 1,
+   "top5": [
+    {
+     "chunk_id": "art047",
+     "article": 47,
+     "heading": "賃金の支払と控除",
+     "kind": "条文本体"
+    },
+    {
+     "chunk_id": "art046",
+     "article": 46,
+     "heading": "賃金の計算期間及び支払日",
+     "kind": "条文本体"
+    },
+    {
+     "chunk_id": "art033",
+     "article": 33,
+     "heading": "賃金の構成",
+     "kind": "条文本体"
+    },
+    {
+     "chunk_id": "art034_ex1",
+     "article": 34,
+     "heading": "基本給",
+     "kind": "記入例"
+    },
+    {
+     "chunk_id": "art023_p9",
+     "article": 23,
+     "heading": "年次有給休暇",
+     "kind": "条文本体"
+    }
+   ]
+  },
+  {
+   "id": "q022",
+   "question": "給料から天引きされるものは何ですか",
+   "difficulty": "medium",
+   "category": "賃金支払",
+   "expected": [
+    "art047"
+   ],
+   "rank": 1,
+   "top5": [
+    {
+     "chunk_id": "art047",
+     "article": 47,
+     "heading": "賃金の支払と控除",
+     "kind": "条文本体"
+    },
+    {
+     "chunk_id": "art045",
+     "article": 45,
+     "heading": "欠勤等の扱い",
+     "kind": "条文本体"
+    },
+    {
+     "chunk_id": "art046",
+     "article": 46,
+     "heading": "賃金の計算期間及び支払日",
+     "kind": "条文本体"
+    },
+    {
+     "chunk_id": "art018",
+     "article": 18,
+     "heading": "遅刻、早退、欠勤等",
+     "kind": "条文本体"
+    },
+    {
+     "chunk_id": "art033",
+     "article": 33,
+     "heading": "賃金の構成",
+     "kind": "条文本体"
+    }
+   ]
+  },
+  {
+   "id": "q023",
+   "question": "急にお金が必要になったとき給料を前払いしてもらえますか",
+   "difficulty": "medium",
+   "category": "賃金支払",
+   "expected": [
+    "art048"
+   ],
+   "rank": 6,
+   "top5": [
+    {
+     "chunk_id": "art042_p7",
+     "article": 42,
+     "heading": "代替休暇",
+     "kind": "条文本体"
+    },
+    {
+     "chunk_id": "art042_p8",
+     "article": 42,
+     "heading": "代替休暇",
+     "kind": "条文本体"
+    },
+    {
+     "chunk_id": "art042_p2",
+     "article": 42,
+     "heading": "代替休暇",
+     "kind": "条文本体"
+    },
+    {
+     "chunk_id": "art042_p3",
+     "article": 42,
+     "heading": "代替休暇",
+     "kind": "条文本体"
+    },
+    {
+     "chunk_id": "art056",
+     "article": 56,
+     "heading": "退職金の支払方法及び支払時期",
+     "kind": "条文本体"
+    }
+   ]
+  },
+  {
+   "id": "q024",
+   "question": "残業代の割増率は何％ですか",
+   "difficulty": "medium",
+   "category": "割増賃金",
+   "expected": [
+    "art040_p1"
+   ],
+   "rank": 2,
+   "top5": [
+    {
+     "chunk_id": "art040_p2",
+     "article": 40,
+     "heading": "割増賃金",
+     "kind": "条文本体"
+    },
+    {
+     "chunk_id": "art040_p1",
+     "article": 40,
+     "heading": "割増賃金",
+     "kind": "条文本体"
+    },
+    {
+     "chunk_id": "art042_p4",
+     "article": 42,
+     "heading": "代替休暇",
+     "kind": "条文本体"
+    },
+    {
+     "chunk_id": "art042_p7",
+     "article": 42,
+     "heading": "代替休暇",
+     "kind": "条文本体"
+    },
+    {
+     "chunk_id": "art041",
+     "article": 41,
+     "heading": "１年単位の変形労働時間制に関する賃金の精算",
+     "kind": "条文本体"
+    }
+   ]
+  },
+  {
+   "id": "q025",
+   "question": "妊娠中に病院へ行く時間はもらえますか",
+   "difficulty": "medium",
+   "category": "母性保護",
+   "expected": [
+    "art026"
+   ],
+   "rank": 1,
+   "top5": [
+    {
+     "chunk_id": "art026",
+     "article": 26,
+     "heading": "母性健康管理の措置",
+     "kind": "条文本体"
+    },
+    {
+     "chunk_id": "art009_ex1",
+     "article": 9,
+     "heading": "育児時間及び生理休暇",
+     "kind": "記入例"
+    },
+    {
+     "chunk_id": "art027",
+     "article": 27,
+     "heading": "育児時間及び生理休暇",
+     "kind": "条文本体"
+    },
+    {
+     "chunk_id": "art025",
+     "article": 25,
+     "heading": "産前産後の休業",
+     "kind": "条文本体"
+    },
+    {
+     "chunk_id": "art042_p3",
+     "article": 42,
+     "heading": "代替休暇",
+     "kind": "条文本体"
+    }
+   ]
+  },
+  {
+   "id": "q026",
+   "question": "健康診断の結果が悪いと仕事を制限されることはありますか",
+   "difficulty": "medium",
+   "category": "安全衛生",
+   "expected": [
+    "art059"
+   ],
+   "rank": 1,
+   "top5": [
+    {
+     "chunk_id": "art059",
+     "article": 59,
+     "heading": "健康診断",
+     "kind": "条文本体"
+    },
+    {
+     "chunk_id": "art060",
+     "article": 60,
+     "heading": "長時間労働者に対する面接指導",
+     "kind": "条文本体"
+    },
+    {
+     "chunk_id": "art061",
+     "article": 61,
+     "heading": "ストレスチェック",
+     "kind": "条文本体"
+    },
+    {
+     "chunk_id": "art026",
+     "article": 26,
+     "heading": "母性健康管理の措置",
+     "kind": "条文本体"
+    },
+    {
+     "chunk_id": "art062",
+     "article": 62,
+     "heading": "労働者の心身の状態に関する情報の適正な取扱い",
+     "kind": "条文本体"
+    }
+   ]
+  },
+  {
+   "id": "q027",
+   "question": "引っ越しなどで提出書類の内容が変わったら届出は必要ですか",
+   "difficulty": "medium",
+   "category": "採用・試用",
+   "expected": [
+    "art005"
+   ],
+   "rank": 1,
+   "top5": [
+    {
+     "chunk_id": "art005",
+     "article": 5,
+     "heading": "採用時の提出書類",
+     "kind": "条文本体"
+    },
+    {
+     "chunk_id": "art016",
+     "article": 16,
+     "heading": "個人情報保護",
+     "kind": "条文本体"
+    },
+    {
+     "chunk_id": "art008",
+     "article": 8,
+     "heading": "人事異動",
+     "kind": "条文本体"
+    },
+    {
+     "chunk_id": "art018",
+     "article": 18,
+     "heading": "遅刻、早退、欠勤等",
+     "kind": "条文本体"
+    },
+    {
+     "chunk_id": "art048",
+     "article": 48,
+     "heading": "賃金の非常時払い",
+     "kind": "条文本体"
+    }
+   ]
+  },
+  {
+   "id": "q028",
+   "question": "出退勤の記録は自分でやらないといけませんか",
+   "difficulty": "medium",
+   "category": "服務",
+   "expected": [
+    "art017"
+   ],
+   "rank": 1,
+   "top5": [
+    {
+     "chunk_id": "art017",
+     "article": 17,
+     "heading": "始業及び終業時刻の記録",
+     "kind": "条文本体"
+    },
+    {
+     "chunk_id": "art045",
+     "article": 45,
+     "heading": "欠勤等の扱い",
+     "kind": "条文本体"
+    },
+    {
+     "chunk_id": "art018",
+     "article": 18,
+     "heading": "遅刻、早退、欠勤等",
+     "kind": "条文本体"
+    },
+    {
+     "chunk_id": "art005",
+     "article": 5,
+     "heading": "採用時の提出書類",
+     "kind": "条文本体"
+    },
+    {
+     "chunk_id": "art016",
+     "article": 16,
+     "heading": "個人情報保護",
+     "kind": "条文本体"
+    }
+   ]
+  },
+  {
+   "id": "q029",
+   "question": "契約社員ですが期限のない雇用に変わることはできますか",
+   "difficulty": "medium",
+   "category": "無期転換",
+   "expected": [
+    "art057"
+   ],
+   "rank": 1,
+   "top5": [
+    {
+     "chunk_id": "art057",
+     "article": 57,
+     "heading": "無期労働契約への転換",
+     "kind": "条文本体"
+    },
+    {
+     "chunk_id": "art042_p3",
+     "article": 42,
+     "heading": "代替休暇",
+     "kind": "条文本体"
+    },
+    {
+     "chunk_id": "art042_p2",
+     "article": 42,
+     "heading": "代替休暇",
+     "kind": "条文本体"
+    },
+    {
+     "chunk_id": "art042_p6",
+     "article": 42,
+     "heading": "代替休暇",
+     "kind": "条文本体"
+    },
+    {
+     "chunk_id": "art051_ex4",
+     "article": 51,
+     "heading": "定年等",
+     "kind": "記入例"
+    }
+   ]
+  },
+  {
+   "id": "q030",
+   "question": "有給があと何日残っているかはどこで確認できますか",
+   "difficulty": "medium",
+   "category": "有給休暇",
+   "expected": [
+    "art023_p9"
+   ],
+   "rank": 1,
+   "top5": [
+    {
+     "chunk_id": "art023_p9",
+     "article": 23,
+     "heading": "年次有給休暇",
+     "kind": "条文本体"
+    },
+    {
+     "chunk_id": "art023_p7",
+     "article": 23,
+     "heading": "年次有給休暇",
+     "kind": "条文本体"
+    },
+    {
+     "chunk_id": "art023_p1",
+     "article": 23,
+     "heading": "年次有給休暇",
+     "kind": "条文本体"
+    },
+    {
+     "chunk_id": "art023_p2",
+     "article": 23,
+     "heading": "年次有給休暇",
+     "kind": "条文本体"
+    },
+    {
+     "chunk_id": "art023_p4",
+     "article": 23,
+     "heading": "年次有給休暇",
+     "kind": "条文本体"
+    }
+   ]
+  },
+  {
+   "id": "q031",
+   "question": "遅刻したら給料は減らされますか",
+   "difficulty": "hard",
+   "category": "勤怠",
+   "expected": [
+    "art018",
+    "art045"
+   ],
+   "rank": 1,
+   "top5": [
+    {
+     "chunk_id": "art045",
+     "article": 45,
+     "heading": "欠勤等の扱い",
+     "kind": "条文本体"
+    },
+    {
+     "chunk_id": "art018",
+     "article": 18,
+     "heading": "遅刻、早退、欠勤等",
+     "kind": "条文本体"
+    },
+    {
+     "chunk_id": "art017",
+     "article": 17,
+     "heading": "始業及び終業時刻の記録",
+     "kind": "条文本体"
+    },
+    {
+     "chunk_id": "art046",
+     "article": 46,
+     "heading": "賃金の計算期間及び支払日",
+     "kind": "条文本体"
+    },
+    {
+     "chunk_id": "art042_p3",
+     "article": 42,
+     "heading": "代替休暇",
+     "kind": "条文本体"
+    }
+   ]
+  },
+  {
+   "id": "q032",
+   "question": "会社の機密情報を外部に漏らしたらどうなりますか",
+   "difficulty": "hard",
+   "category": "懲戒",
+   "expected": [
+    "art011",
+    "art068"
+   ],
+   "rank": 3,
+   "top5": [
+    {
+     "chunk_id": "art016",
+     "article": 16,
+     "heading": "個人情報保護",
+     "kind": "条文本体"
+    },
+    {
+     "chunk_id": "art070",
+     "article": 70,
+     "heading": "副業・兼業",
+     "kind": "条文本体"
+    },
+    {
+     "chunk_id": "art011",
+     "article": 11,
+     "heading": "遵守事項",
+     "kind": "条文本体"
+    },
+    {
+     "chunk_id": "art069",
+     "article": 69,
+     "heading": "公益通報者の保護",
+     "kind": "条文本体"
+    },
+    {
+     "chunk_id": "art068",
+     "article": 68,
+     "heading": "懲戒の事由",
+     "kind": "条文本体"
+    }
+   ]
+  },
+  {
+   "id": "q033",
+   "question": "休職期間が終わっても復帰できない場合はどうなりますか",
+   "difficulty": "hard",
+   "category": "休職",
+   "expected": [
+    "art009",
+    "art052"
+   ],
+   "rank": 1,
+   "top5": [
+    {
+     "chunk_id": "art009",
+     "article": 9,
+     "heading": "休職",
+     "kind": "条文本体"
+    },
+    {
+     "chunk_id": "art042_p8",
+     "article": 42,
+     "heading": "代替休暇",
+     "kind": "条文本体"
+    },
+    {
+     "chunk_id": "art042_p7",
+     "article": 42,
+     "heading": "代替休暇",
+     "kind": "条文本体"
+    },
+    {
+     "chunk_id": "art042_p3",
+     "article": 42,
+     "heading": "代替休暇",
+     "kind": "条文本体"
+    },
+    {
+     "chunk_id": "art023_p7",
+     "article": 23,
+     "heading": "年次有給休暇",
+     "kind": "条文本体"
+    }
+   ]
+  },
+  {
+   "id": "q034",
+   "question": "定年は何歳ですか",
+   "difficulty": "hard",
+   "category": "退職",
+   "expected": [
+    "art051_ex1",
+    "art051_ex2",
+    "art051_ex3",
+    "art051_ex4"
+   ],
+   "rank": 1,
+   "top5": [
+    {
+     "chunk_id": "art051_ex4",
+     "article": 51,
+     "heading": "定年等",
+     "kind": "記入例"
+    },
+    {
+     "chunk_id": "art051_ex2",
+     "article": 51,
+     "heading": "定年等",
+     "kind": "記入例"
+    },
+    {
+     "chunk_id": "art051_ex1",
+     "article": 51,
+     "heading": "定年等",
+     "kind": "記入例"
+    },
+    {
+     "chunk_id": "art051_ex3",
+     "article": 51,
+     "heading": "定年等",
+     "kind": "記入例"
+    },
+    {
+     "chunk_id": "art057",
+     "article": 57,
+     "heading": "無期労働契約への転換",
+     "kind": "条文本体"
+    }
+   ]
+  },
+  {
+   "id": "q035",
+   "question": "体調を崩して長く休むことになったらどうなりますか",
+   "difficulty": "hard",
+   "category": "休職",
+   "expected": [
+    "art009"
+   ],
+   "rank": 2,
+   "top5": [
+    {
+     "chunk_id": "art042_p3",
+     "article": 42,
+     "heading": "代替休暇",
+     "kind": "条文本体"
+    },
+    {
+     "chunk_id": "art009",
+     "article": 9,
+     "heading": "休職",
+     "kind": "条文本体"
+    },
+    {
+     "chunk_id": "art018",
+     "article": 18,
+     "heading": "遅刻、早退、欠勤等",
+     "kind": "条文本体"
+    },
+    {
+     "chunk_id": "art042_p2",
+     "article": 42,
+     "heading": "代替休暇",
+     "kind": "条文本体"
+    },
+    {
+     "chunk_id": "art023_p7",
+     "article": 23,
+     "heading": "年次有給休暇",
+     "kind": "条文本体"
+    }
+   ]
+  },
+  {
+   "id": "q036",
+   "question": "休みの日に仕事を頼まれたら断れませんか",
+   "difficulty": "hard",
+   "category": "労働時間・休日",
+   "expected": [
+    "art021"
+   ],
+   "rank": null,
+   "top5": [
+    {
+     "chunk_id": "art042_p3",
+     "article": 42,
+     "heading": "代替休暇",
+     "kind": "条文本体"
+    },
+    {
+     "chunk_id": "art020",
+     "article": 20,
+     "heading": "休日",
+     "kind": "条文本体"
+    },
+    {
+     "chunk_id": "art020_ex1",
+     "article": 20,
+     "heading": "休日",
+     "kind": "記入例"
+    },
+    {
+     "chunk_id": "art018",
+     "article": 18,
+     "heading": "遅刻、早退、欠勤等",
+     "kind": "条文本体"
+    },
+    {
+     "chunk_id": "art008",
+     "article": 8,
+     "heading": "人事異動",
+     "kind": "条文本体"
+    }
+   ]
+  },
+  {
+   "id": "q037",
+   "question": "残業続きで疲れているとき会社に何か対応してもらえますか",
+   "difficulty": "hard",
+   "category": "安全衛生",
+   "expected": [
+    "art060"
+   ],
+   "rank": 4,
+   "top5": [
+    {
+     "chunk_id": "art042_p6",
+     "article": 42,
+     "heading": "代替休暇",
+     "kind": "条文本体"
+    },
+    {
+     "chunk_id": "art042_p8",
+     "article": 42,
+     "heading": "代替休暇",
+     "kind": "条文本体"
+    },
+    {
+     "chunk_id": "art042_p3",
+     "article": 42,
+     "heading": "代替休暇",
+     "kind": "条文本体"
+    },
+    {
+     "chunk_id": "art060",
+     "article": 60,
+     "heading": "長時間労働者に対する面接指導",
+     "kind": "条文本体"
+    },
+    {
+     "chunk_id": "art042_p7",
+     "article": 42,
+     "heading": "代替休暇",
+     "kind": "条文本体"
+    }
+   ]
+  },
+  {
+   "id": "q038",
+   "question": "夜10時以降に働いたら給料は増えますか",
+   "difficulty": "hard",
+   "category": "割増賃金",
+   "expected": [
+    "art040_p2"
+   ],
+   "rank": 1,
+   "top5": [
+    {
+     "chunk_id": "art040_p2",
+     "article": 40,
+     "heading": "割増賃金",
+     "kind": "条文本体"
+    },
+    {
+     "chunk_id": "art040_p1",
+     "article": 40,
+     "heading": "割増賃金",
+     "kind": "条文本体"
+    },
+    {
+     "chunk_id": "art042_p5",
+     "article": 42,
+     "heading": "代替休暇",
+     "kind": "条文本体"
+    },
+    {
+     "chunk_id": "art049",
+     "article": 49,
+     "heading": "昇給",
+     "kind": "条文本体"
+    },
+    {
+     "chunk_id": "art046",
+     "article": 46,
+     "heading": "賃金の計算期間及び支払日",
+     "kind": "条文本体"
+    }
+   ]
+  },
+  {
+   "id": "q039",
+   "question": "出産後はいつから仕事に戻れますか",
+   "difficulty": "hard",
+   "category": "母性保護",
+   "expected": [
+    "art025"
+   ],
+   "rank": 1,
+   "top5": [
+    {
+     "chunk_id": "art025",
+     "article": 25,
+     "heading": "産前産後の休業",
+     "kind": "条文本体"
+    },
+    {
+     "chunk_id": "art026",
+     "article": 26,
+     "heading": "母性健康管理の措置",
+     "kind": "条文本体"
+    },
+    {
+     "chunk_id": "art023_p6",
+     "article": 23,
+     "heading": "年次有給休暇",
+     "kind": "条文本体"
+    },
+    {
+     "chunk_id": "art027",
+     "article": 27,
+     "heading": "育児時間及び生理休暇",
+     "kind": "条文本体"
+    },
+    {
+     "chunk_id": "art023_p7",
+     "article": 23,
+     "heading": "年次有給休暇",
+     "kind": "条文本体"
+    }
+   ]
+  },
+  {
+   "id": "q040",
+   "question": "転勤や部署異動の命令は断れますか",
+   "difficulty": "hard",
+   "category": "人事異動",
+   "expected": [
+    "art008"
+   ],
+   "rank": 1,
+   "top5": [
+    {
+     "chunk_id": "art008",
+     "article": 8,
+     "heading": "人事異動",
+     "kind": "条文本体"
+    },
+    {
+     "chunk_id": "art015",
+     "article": 15,
+     "heading": "その他あらゆるハラスメントの禁止",
+     "kind": "条文本体"
+    },
+    {
+     "chunk_id": "art042_p3",
+     "article": 42,
+     "heading": "代替休暇",
+     "kind": "条文本体"
+    },
+    {
+     "chunk_id": "art016",
+     "article": 16,
+     "heading": "個人情報保護",
+     "kind": "条文本体"
+    },
+    {
+     "chunk_id": "art012",
+     "article": 12,
+     "heading": "",
+     "kind": "条文本体"
+    }
+   ]
+  }
+ ]
+}

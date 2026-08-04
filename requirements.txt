@@ -6,3 +6,5 @@ streamlit==1.60.*
 psutil==7.*
 pytest==8.*
 requests>=2.32
+janome==0.5.*
+python-dotenv==1.2.*
