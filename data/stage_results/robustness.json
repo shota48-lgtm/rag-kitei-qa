@@ -1,0 +1,519 @@
+{
+ "summary": {
+  "retrieval_hit@5": "20/20",
+  "false_rejections": "1/20",
+  "citation_hit": "19/20",
+  "by_category": {
+   "word_only": "検索5/5 誤棄却0/5 出典5/5",
+   "colloquial": "検索5/5 誤棄却0/5 出典5/5",
+   "verbose": "検索5/5 誤棄却1/5 出典4/5",
+   "notation_variant": "検索5/5 誤棄却0/5 出典5/5"
+  },
+  "total_requests": 20
+ },
+ "results": [
+  {
+   "id": "r001",
+   "question": "有給",
+   "category": "word_only",
+   "source_id": "q006",
+   "expected_articles": [
+    23
+   ],
+   "expected_behavior": "answer",
+   "retrieved_articles": [
+    23,
+    23,
+    43,
+    42,
+    42
+   ],
+   "retrieval_hit": true,
+   "citation_hit": true,
+   "answer": "第23条に年次有給休暇の定めがあります。付与日から1年以内に取得しなかった年次有給休暇は、付与日から2年以内に限り繰り越して取得することができることや、労働者代表との書面による協定により5日を超える部分についてあらかじめ時季を指定して取得させることがあることなどが定められています。具体的に知りたい点があれば、あらためてご質問ください。",
+   "citations": [
+    23
+   ],
+   "is_rejected": false,
+   "rejection_reason": ""
+  },
+  {
+   "id": "r002",
+   "question": "残業代",
+   "category": "word_only",
+   "source_id": "q024",
+   "expected_articles": [
+    40
+   ],
+   "expected_behavior": "answer",
+   "retrieved_articles": [
+    40,
+    42,
+    42,
+    42,
+    42
+   ],
+   "retrieval_hit": true,
+   "citation_hit": true,
+   "answer": "第40条に割増賃金の定めがあります。月給制、日給制、時間給制における時間外労働、休日労働、深夜労働の割増賃金の計算方法が規定されています。具体的に知りたい点があれば、あらためてご質問ください。",
+   "citations": [
+    40
+   ],
+   "is_rejected": false,
+   "rejection_reason": ""
+  },
+  {
+   "id": "r003",
+   "question": "試用期間",
+   "category": "word_only",
+   "source_id": "q001",
+   "expected_articles": [
+    6
+   ],
+   "expected_behavior": "answer",
+   "retrieved_articles": [
+    6,
+    42,
+    23,
+    23,
+    23
+   ],
+   "retrieval_hit": true,
+   "citation_hit": true,
+   "answer": "第6条に試用期間の定めがあります。新たに採用した者については採用した日から一定期間を試用期間とし、試用期間中に労働者として不適格と認めた者は解雇することがあることや、試用期間は勤続年数に通算することなどが定められています。具体的に知りたい点があれば、あらためてご質問ください。",
+   "citations": [
+    6
+   ],
+   "is_rejected": false,
+   "rejection_reason": ""
+  },
+  {
+   "id": "r004",
+   "question": "退職",
+   "category": "word_only",
+   "source_id": "q019",
+   "expected_articles": [
+    52
+   ],
+   "expected_behavior": "answer",
+   "retrieved_articles": [
+    52,
+    55,
+    56,
+    9,
+    54
+   ],
+   "retrieval_hit": true,
+   "citation_hit": true,
+   "answer": "第52条や第54条などに退職の定めがあります。退職の事由や退職金などについて記載されています。具体的に知りたい点があれば、あらためてご質問ください。",
+   "citations": [
+    52,
+    54
+   ],
+   "is_rejected": false,
+   "rejection_reason": ""
+  },
+  {
+   "id": "r005",
+   "question": "休職",
+   "category": "word_only",
+   "source_id": "q010",
+   "expected_articles": [
+    9
+   ],
+   "expected_behavior": "answer",
+   "retrieved_articles": [
+    9,
+    55,
+    42,
+    43,
+    42
+   ],
+   "retrieval_hit": true,
+   "citation_hit": true,
+   "answer": "第9条、第43条、第55条などに休職の定めがあります。第9条では、業務外の傷病による欠勤が一定期間を超える場合や特別な事情がある場合に休職とすることや、休職期間満了時の対応などが定められています。具体的に知りたい点があれば、あらためてご質問ください。",
+   "citations": [
+    9,
+    43,
+    55
+   ],
+   "is_rejected": false,
+   "rejection_reason": ""
+  },
+  {
+   "id": "r006",
+   "question": "有給って何日もらえるの",
+   "category": "colloquial",
+   "source_id": "q006",
+   "expected_articles": [
+    23
+   ],
+   "expected_behavior": "answer",
+   "retrieved_articles": [
+    23,
+    23,
+    23,
+    43,
+    42
+   ],
+   "retrieval_hit": true,
+   "citation_hit": true,
+   "answer": "第23条に年次有給休暇の定めがあります。採用日から6か月間継続勤務し、8割以上出勤した場合に10日が付与されます。具体的に知りたい点があれば、あらためてご質問ください。",
+   "citations": [
+    23
+   ],
+   "is_rejected": false,
+   "rejection_reason": ""
+  },
+  {
+   "id": "r007",
+   "question": "遅刻したらどうなんの",
+   "category": "colloquial",
+   "source_id": "q031",
+   "expected_articles": [
+    18,
+    45
+   ],
+   "expected_behavior": "answer",
+   "retrieved_articles": [
+    18,
+    45,
+    68,
+    17,
+    42
+   ],
+   "retrieval_hit": true,
+   "citation_hit": true,
+   "answer": "遅刻や早退、欠勤等をする際は、事前に申し出るとともに承認を受けなければなりません。やむを得ない理由で事前に申し出ることができなかった場合は、事後に速やかに届出をし、承認を得る必要があります。また、原則として不就労分に対応する賃金は控除されます。",
+   "citations": [
+    18,
+    45
+   ],
+   "is_rejected": false,
+   "rejection_reason": ""
+  },
+  {
+   "id": "r008",
+   "question": "ボーナスって出るの?",
+   "category": "colloquial",
+   "source_id": "q009",
+   "expected_articles": [
+    50
+   ],
+   "expected_behavior": "answer",
+   "retrieved_articles": [
+    50,
+    55,
+    43,
+    42,
+    44
+   ],
+   "retrieval_hit": true,
+   "citation_hit": true,
+   "answer": "第50条に賞与の定めがあります。賞与は、原則として、算定対象期間に在籍した労働者に対し、会社の業績等を勘案して支給日に支給されます。ただし、会社の業績の著しい低下その他やむを得ない事由により、支給時期を延期し、又は支給しないことがあります。賞与の額は、会社の業績及び労働者の勤務成績などを考慮して各人ごとに決定されます。なお、規程ではその項目を定める形式になっていますが、具体的な値は文書上で確定していません。会社(人事)にご確認ください。",
+   "citations": [
+    50
+   ],
+   "is_rejected": false,
+   "rejection_reason": ""
+  },
+  {
+   "id": "r009",
+   "question": "会社辞めたいんだけどどうすればいい?",
+   "category": "colloquial",
+   "source_id": "q019",
+   "expected_articles": [
+    52
+   ],
+   "expected_behavior": "answer",
+   "retrieved_articles": [
+    52,
+    53,
+    18,
+    8,
+    42
+   ],
+   "retrieval_hit": true,
+   "citation_hit": true,
+   "answer": "第52条に退職の定めがあります。退職を願い出て会社が承認したとき、又は退職願を提出して  日を経過したときに退職となります。具体的に知りたい点があれば、あらためてご質問ください。",
+   "citations": [
+    52
+   ],
+   "is_rejected": false,
+   "rejection_reason": ""
+  },
+  {
+   "id": "r010",
+   "question": "副業ってOK?",
+   "category": "colloquial",
+   "source_id": "q005",
+   "expected_articles": [
+    70
+   ],
+   "expected_behavior": "answer",
+   "retrieved_articles": [
+    38,
+    70,
+    42,
+    19,
+    15
+   ],
+   "retrieval_hit": true,
+   "citation_hit": true,
+   "answer": "第70条に副業・兼業の定めがあります。労働者は、勤務時間外において、他の会社等の業務に従事することができます。ただし、業務に従事することにより労務提供上の支障がある場合など、一定の場合には会社が禁止又は制限することがあります。具体的に知りたい点があれば、あらためてご質問ください。",
+   "citations": [
+    70
+   ],
+   "is_rejected": false,
+   "rejection_reason": ""
+  },
+  {
+   "id": "r011",
+   "question": "入社して3ヶ月なんですが、有給を使いたいと思っています。可能でしょうか",
+   "category": "verbose",
+   "source_id": "q016",
+   "expected_articles": [
+    23
+   ],
+   "expected_behavior": "answer",
+   "retrieved_articles": [
+    43,
+    23,
+    42,
+    23,
+    23
+   ],
+   "retrieval_hit": true,
+   "citation_hit": true,
+   "answer": "採用日から6か月間継続勤務し、所定労働日の8割以上出勤した労働者に対して年次有給休暇が与えられます。",
+   "citations": [
+    23
+   ],
+   "is_rejected": false,
+   "rejection_reason": ""
+  },
+  {
+   "id": "r012",
+   "question": "先日父が亡くなりまして、葬儀などでしばらく休みたいのですが、何日くらい休暇をもらえるのでしょうか",
+   "category": "verbose",
+   "source_id": "q002",
+   "expected_articles": [
+    30
+   ],
+   "expected_behavior": "answer",
+   "retrieved_articles": [
+    30,
+    42,
+    42,
+    43,
+    32
+   ],
+   "retrieval_hit": true,
+   "citation_hit": true,
+   "answer": "規程ではその項目を定める形式になっていますが、具体的な値は文書上で確定していません。会社(人事)にご確認ください。",
+   "citations": [
+    30
+   ],
+   "is_rejected": false,
+   "rejection_reason": ""
+  },
+  {
+   "id": "r013",
+   "question": "ここ最近、夜10時過ぎまで残業する日が続いています。この分の給料は増えるものなのでしょうか",
+   "category": "verbose",
+   "source_id": "q038",
+   "expected_articles": [
+    40
+   ],
+   "expected_behavior": "answer",
+   "retrieved_articles": [
+    40,
+    40,
+    42,
+    49,
+    42
+   ],
+   "retrieval_hit": true,
+   "citation_hit": true,
+   "answer": "午後10時から午前5時までの間に労働させた場合の深夜労働の割増賃金についての定めがあります。月給制、日給制、時間給制のそれぞれの計算方法に基づいて支給されます。",
+   "citations": [
+    40
+   ],
+   "is_rejected": false,
+   "rejection_reason": ""
+  },
+  {
+   "id": "r014",
+   "question": "体調を崩してしまい、1か月ほど会社を休んでいます。このまま休み続けることになったらどうなりますか",
+   "category": "verbose",
+   "source_id": "q035",
+   "expected_articles": [
+    9
+   ],
+   "expected_behavior": "answer",
+   "retrieved_articles": [
+    9,
+    68,
+    42,
+    42,
+    43
+   ],
+   "retrieval_hit": true,
+   "citation_hit": true,
+   "answer": "業務外の傷病による欠勤が規程に定める月数を超えてなお療養を継続する場合などは休職となります。第1号により休職し、休職期間が満了してもなお傷病が治癒せず就業が困難な場合は、休職期間の満了をもって退職となります。なお、休職に関する具体的な期間などの項目は規程では空欄になっており、具体的な値は文書上で確定していません。会社(人事)にご確認ください。",
+   "citations": [
+    9
+   ],
+   "is_rejected": false,
+   "rejection_reason": ""
+  },
+  {
+   "id": "r015",
+   "question": "来月引っ越しをする予定があります。会社に何か届け出をする必要はありますか",
+   "category": "verbose",
+   "source_id": "q027",
+   "expected_articles": [
+    5
+   ],
+   "expected_behavior": "answer",
+   "retrieved_articles": [
+    5,
+    18,
+    16,
+    8,
+    23
+   ],
+   "retrieval_hit": true,
+   "citation_hit": false,
+   "answer": "規程に記載がありません。",
+   "citations": [],
+   "is_rejected": true,
+   "rejection_reason": "引越しに関する届け出についての規定が提示された条文に存在しないため。"
+  },
+  {
+   "id": "r016",
+   "question": "有休は何日もらえますか",
+   "category": "notation_variant",
+   "source_id": "q006",
+   "expected_articles": [
+    23
+   ],
+   "expected_behavior": "answer",
+   "retrieved_articles": [
+    23,
+    23,
+    42,
+    42,
+    43
+   ],
+   "retrieval_hit": true,
+   "citation_hit": true,
+   "answer": "採用日から6か月間継続勤務し、所定労働日の8割以上出勤した労働者に対しては、10日の年次有給休暇が与えられます。その後1年間継続勤務するごとに、当該1年間において所定労働日の8割以上出勤した労働者に対しては、勤続期間に応じた日数の年次有給休暇が与えられます。また、週所定労働時間30時間未満などの条件に該当する労働者に対しては、所定労働日数及び勤続期間に応じた日数の年次有給休暇が与えられます。",
+   "citations": [
+    23
+   ],
+   "is_rejected": false,
+   "rejection_reason": ""
+  },
+  {
+   "id": "r017",
+   "question": "年休はいつから使えますか",
+   "category": "notation_variant",
+   "source_id": "q016",
+   "expected_articles": [
+    23
+   ],
+   "expected_behavior": "answer",
+   "retrieved_articles": [
+    23,
+    23,
+    23,
+    23,
+    42
+   ],
+   "retrieval_hit": true,
+   "citation_hit": true,
+   "answer": "採用日から6か月間継続勤務し、所定労働日の8割以上出勤した労働者に対して年次有給休暇が与えられます。",
+   "citations": [
+    23
+   ],
+   "is_rejected": false,
+   "rejection_reason": ""
+  },
+  {
+   "id": "r018",
+   "question": "試傭期間はどれくらいですか",
+   "category": "notation_variant",
+   "source_id": "q001",
+   "expected_articles": [
+    6
+   ],
+   "expected_behavior": "answer",
+   "retrieved_articles": [
+    6,
+    42,
+    23,
+    32,
+    23
+   ],
+   "retrieval_hit": true,
+   "citation_hit": true,
+   "answer": "労働者として新たに採用した者については、採用した日から月間を試用期間としますが、会社が特に認めたときは、試用期間を短縮し、又は設けないことがあります。なお、試用期間は勤続年数に通算されます。規程ではその項目を定める形式になっていますが、具体的な値は文書上で確定していません。会社(人事)にご確認ください。",
+   "citations": [
+    6
+   ],
+   "is_rejected": false,
+   "rejection_reason": ""
+  },
+  {
+   "id": "r019",
+   "question": "ボーナスはもらえますか",
+   "category": "notation_variant",
+   "source_id": "q009",
+   "expected_articles": [
+    50
+   ],
+   "expected_behavior": "answer",
+   "retrieved_articles": [
+    50,
+    42,
+    66,
+    55,
+    23
+   ],
+   "retrieval_hit": true,
+   "citation_hit": true,
+   "answer": "規程では賞与についての定めがありますが、賞与の支給に関する算定対象期間や支給日などの具体的な値は文書上で確定していません。会社(人事)にご確認ください。",
+   "citations": [
+    50
+   ],
+   "is_rejected": false,
+   "rejection_reason": ""
+  },
+  {
+   "id": "r020",
+   "question": "健診は年に何回ありますか",
+   "category": "notation_variant",
+   "source_id": "q004",
+   "expected_articles": [
+    59
+   ],
+   "expected_behavior": "answer",
+   "retrieved_articles": [
+    59,
+    61,
+    26,
+    60,
+    29
+   ],
+   "retrieval_hit": true,
+   "citation_hit": true,
+   "answer": "労働者に対しては、採用の際及び毎年1回、定期に健康診断を行います。また、深夜労働に従事する者は6か月ごとに1回行います。",
+   "citations": [
+    59
+   ],
+   "is_rejected": false,
+   "rejection_reason": ""
+  }
+ ]
+}

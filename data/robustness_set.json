@@ -1,0 +1,22 @@
+[
+ {"id": "r001", "question": "有給", "category": "word_only", "source_id": "q006", "expected_articles": [23], "expected_behavior": "answer"},
+ {"id": "r002", "question": "残業代", "category": "word_only", "source_id": "q024", "expected_articles": [40], "expected_behavior": "answer"},
+ {"id": "r003", "question": "試用期間", "category": "word_only", "source_id": "q001", "expected_articles": [6], "expected_behavior": "answer"},
+ {"id": "r004", "question": "退職", "category": "word_only", "source_id": "q019", "expected_articles": [52], "expected_behavior": "answer"},
+ {"id": "r005", "question": "休職", "category": "word_only", "source_id": "q010", "expected_articles": [9], "expected_behavior": "answer"},
+ {"id": "r006", "question": "有給って何日もらえるの", "category": "colloquial", "source_id": "q006", "expected_articles": [23], "expected_behavior": "answer"},
+ {"id": "r007", "question": "遅刻したらどうなんの", "category": "colloquial", "source_id": "q031", "expected_articles": [18, 45], "expected_behavior": "answer"},
+ {"id": "r008", "question": "ボーナスって出るの?", "category": "colloquial", "source_id": "q009", "expected_articles": [50], "expected_behavior": "answer"},
+ {"id": "r009", "question": "会社辞めたいんだけどどうすればいい?", "category": "colloquial", "source_id": "q019", "expected_articles": [52], "expected_behavior": "answer"},
+ {"id": "r010", "question": "副業ってOK?", "category": "colloquial", "source_id": "q005", "expected_articles": [70], "expected_behavior": "answer"},
+ {"id": "r011", "question": "入社して3ヶ月なんですが、有給を使いたいと思っています。可能でしょうか", "category": "verbose", "source_id": "q016", "expected_articles": [23], "expected_behavior": "answer"},
+ {"id": "r012", "question": "先日父が亡くなりまして、葬儀などでしばらく休みたいのですが、何日くらい休暇をもらえるのでしょうか", "category": "verbose", "source_id": "q002", "expected_articles": [30], "expected_behavior": "answer"},
+ {"id": "r013", "question": "ここ最近、夜10時過ぎまで残業する日が続いています。この分の給料は増えるものなのでしょうか", "category": "verbose", "source_id": "q038", "expected_articles": [40], "expected_behavior": "answer"},
+ {"id": "r014", "question": "体調を崩してしまい、1か月ほど会社を休んでいます。このまま休み続けることになったらどうなりますか", "category": "verbose", "source_id": "q035", "expected_articles": [9], "expected_behavior": "answer"},
+ {"id": "r015", "question": "来月引っ越しをする予定があります。会社に何か届け出をする必要はありますか", "category": "verbose", "source_id": "q027", "expected_articles": [5], "expected_behavior": "answer"},
+ {"id": "r016", "question": "有休は何日もらえますか", "category": "notation_variant", "source_id": "q006", "expected_articles": [23], "expected_behavior": "answer"},
+ {"id": "r017", "question": "年休はいつから使えますか", "category": "notation_variant", "source_id": "q016", "expected_articles": [23], "expected_behavior": "answer"},
+ {"id": "r018", "question": "試傭期間はどれくらいですか", "category": "notation_variant", "source_id": "q001", "expected_articles": [6], "expected_behavior": "answer"},
+ {"id": "r019", "question": "ボーナスはもらえますか", "category": "notation_variant", "source_id": "q009", "expected_articles": [50], "expected_behavior": "answer"},
+ {"id": "r020", "question": "健診は年に何回ありますか", "category": "notation_variant", "source_id": "q004", "expected_articles": [59], "expected_behavior": "answer"}
+]
