@@ -56,7 +56,18 @@ BM25 は k1=1.5, b=0.75、トークナイザは Janome
 ※Phase 3 の実測ではハイブリッドがベクトル単独を下回り不採用
 (docs/PHASE3_RESULT.md 参照)。定義は再現のため残す。
 
+## 生成評価における temperature 固定(Phase 4 で確立)
+
+- 生成(LLM)を含む評価・A/B比較では、generationConfig に temperature=0、
+  topP=1、candidateCount=1 を必ず明示する(src/generator/generator.py の
+  GENERATION_CONFIG)。未固定の比較は揺らぎとプロンプト差を分離できない
+- ただし gemini-3.5-flash-lite は temperature=0 でも文言レベルでは
+  非決定的であることを実測済み(同一入力3回で answer が毎回異なる。
+  citations・棄却判定は一致)。生成評価の指標は±1問程度の揺らぎを含む
+  ものとして解釈し、1問差での優劣判断をしない
+
 ## 変更ログ
 
 - 2026-08-04: 初版作成(Phase 2 CANON STEP 3)
 - 2026-08-04: RRF融合式を追記(Phase 3 STAGE 3)
+- 2026-08-04: 生成評価のtemperature固定の必要性を追記(Phase 4)
